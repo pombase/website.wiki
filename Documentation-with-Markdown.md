@@ -69,7 +69,7 @@ eg.
     </bold>
     <img src="http://pombase2.bioinformatics.nz/assets/pombase-logo.png"/>
 
-    # Some other header
+    # Some other text
 
 renders as:
 

@@ -1,1 +1,2 @@
-[Documentation with Markdown](Documentation-with-Markdown)
+- [[Documentation with Markdown|Documentation-with-Markdown]]
+- [[Website configuration|Config-file]]

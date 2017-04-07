@@ -1,0 +1,91 @@
+## Structure
+
+There is now a directory to contain Markdown documentation:
+  https://github.com/pombase/website/tree/master/frontend/src/docs
+
+The plan is to have a sub-directory of docs for each of the documentation paths (so "about/", "help/", "community/" etc.)
+
+Each directory will also contain a "menu.md" file containing the Markdown that should appear in the menu at the left.  And an "index.md" which contains the content you should see when you go to eg. http://www.pombase.org/community/
+(ie. you go to a section but don't specify which page)
+
+## Markdown
+
+Here's an example Markdown file:
+  https://raw.githubusercontent.com/pombase/website/master/frontend/src/docs/community/fission-yeast-community-curation-project.md
+
+GitHub renders Markdown into nice HTML by default:
+  https://github.com/pombase/website/blob/master/frontend/src/docs/community/fission-yeast-community-curation-project.md
+
+There are a few sample pages linked to from the "Docs" section of the main page:
+  http://pombase2.bioinformatics.nz/
+
+## Editing and re-release
+
+If you make changes, I'll need to re-release the site (for now, I hope to make that more automatic that at some point).  Let me know if you make changes.  It generally takes less than a minute to re-release.
+
+The pages can be edited online via GitHub or locally.  GitHub renders the Markdown files as HTML so you can view them live(-ish).  Unfortunately it does a bad job on tables that don't have headers.  eg.
+  https://github.com/pombase/website/blob/master/frontend/src/docs/about/index.md
+
+## Tables
+
+If you have a table with a header it needs to be formatted like this:
+
+    |some header | other header|
+    |------------|-------------|
+    |value 1     | value 2     |
+    |some data   | other data  |
+
+which renders as:
+
+|some header | other header|
+|-------|------|
+|value 1      | value 2   |
+|some data | other data|
+
+The amount of whitespace doesn't matter and the numbers dashes doesn't either.  So that second like could be: "|-|-|"
+
+You need as many sets of dashes as you have columns.  eg. "|-|-|-|" for a three column table.
+
+If you don't have a header you still need the "|-|-|" for it to display properly on the web site.  I won't display properly on GitHub without a header though.
+
+## Pandoc
+
+For the PomBase v2 pages the markdown files are being processed with Pandoc which has a very comprehensive implementation of Markdown:
+  http://pandoc.org/MANUAL.html#pandocs-markdown
+
+Pandoc has lots of options and features so I'm sure it will cope with most of our documentation needs.
+
+### Embedded HTML
+
+One helpful Markdown feature that we may need is the ability to stick arbitrary HTML in the file.  This might help with moving some of the more complicated pages across 
+
+eg.
+
+    - some list item
+    - other item
+
+    <bold>
+       BOLD text
+    </bold>
+    <img src="http://pombase2.bioinformatics.nz/assets/pombase-logo.png"/>
+
+    # Some other header
+
+renders as:
+
+- some list item
+- other item
+
+**BOLD text**
+<img src="http://pombase2.bioinformatics.nz/assets/pombase-logo.png"/>
+
+# Some other text
+
+## Internal PomBase v2 page links
+
+If you need to link to another page in PomBase v2, use path without the `http://pombase2.bioinformatics.nz/` bit.  eg. `[Mailing lists](community/mailing-lists)`
+
+There are two examples in the menu.md for the community section:
+  https://raw.githubusercontent.com/pombase/website/master/frontend/src/docs/community/menu.md
+
+You can link to any page, including gene pages.  eg. `[cdc2 page](gene/SPCC1739.11c)`

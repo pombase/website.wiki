@@ -54,7 +54,7 @@ It can even import CSV files.
 
 ## Editing
 
-This editor shows the HTML version of the Markdown text as you type, including table:
+This editor shows the HTML version of the Markdown text as you type, including tables:
 https://stackedit.io/editor
 
 ## Pandoc
@@ -82,6 +82,8 @@ eg.
 
 renders as:
 
+----
+
 - some list item
 - other item
 
@@ -89,6 +91,8 @@ renders as:
 <img src="http://pombase2.bioinformatics.nz/assets/pombase-logo.png"/>
 
 # Some other text
+
+----
 
 ## Internal PomBase v2 page links
 

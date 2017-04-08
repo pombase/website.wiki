@@ -46,7 +46,11 @@ The amount of whitespace doesn't matter and the numbers dashes doesn't either.  
 
 You need as many sets of dashes as you have columns.  eg. "|-|-|-|" for a three column table.
 
-If you don't have a header you still need the "|-|-|" for it to display properly on the web site.  I won't display properly on GitHub without a header though.
+If you don't have a header you still need the "|-|-|" for it to display properly on the web site.  It won't display properly on GitHub without a header though.
+
+Here's a tool for creating tables in the right format:
+-  http://www.tablesgenerator.com/markdown_tables
+It can even import CSV files.
 
 ## Pandoc
 

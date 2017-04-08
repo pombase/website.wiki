@@ -19,7 +19,7 @@ GitHub renders Markdown into nice HTML by default:
 There are a few sample pages linked to from the "Docs" section of the main page:
   http://pombase2.bioinformatics.nz/
 
-## Editing and re-release
+## Releasing changes
 
 If you make changes, I'll need to re-release the site (for now, I hope to make that more automatic that at some point).  Let me know if you make changes.  It generally takes less than a minute to re-release.
 
@@ -51,6 +51,11 @@ If you don't have a header you still need the "|-|-|" for it to display properly
 Here's a tool for creating tables in the right format:
 -  http://www.tablesgenerator.com/markdown_tables
 It can even import CSV files.
+
+## Editing
+
+This editor shows the HTML version of the Markdown text as you type, including table:
+https://stackedit.io/editor
 
 ## Pandoc
 

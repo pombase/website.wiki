@@ -102,3 +102,7 @@ There are two examples in the menu.md for the community section:
   https://raw.githubusercontent.com/pombase/website/master/frontend/src/docs/community/menu.md
 
 You can link to any page, including gene pages.  eg. `[cdc2 page](gene/SPCC1739.11c)`
+
+# Issues
+
+See: [#239](../../issues/239) and [#254](../../issues/254)

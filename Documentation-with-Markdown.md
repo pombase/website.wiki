@@ -105,4 +105,4 @@ You can link to any page, including gene pages.  eg. `[cdc2 page](gene/SPCC1739.
 
 # Issues
 
-See: [#239](../../issues/239) and [#254](../../issues/254)
+See: [#239](/pombase/website/issues/239) and [#254](/pombase/website/issues/254)

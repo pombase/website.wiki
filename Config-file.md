@@ -34,6 +34,10 @@ The name for the filter that is shown to the user.
 
 A unique identifier for this filter.  eg. "evidence"
 
+#### `detailed_view_only`
+
+Should be "true" for filters the should only be shown in the detail (non-summary) view
+
 #### `term_categories`
 
 For `term` type filters this is used to group the annotation by ancestor term.  Each category has:
@@ -42,6 +46,13 @@ For `term` type filters this is used to group the annotation by ancestor term.  
  - an ancestors list with the ancestor term ID and the relation to follow to get to the ancestor
 
 There can be multiple ancestors per category.  The category will contain all terms that have any of the configured ancestors.
+
+#### `evidence_categories`
+
+Each has:
+
+ - a `display_name` like "Western blot"
+ - an `evidence_codes` list
 
 ### `summary_relations_to_hide`
 

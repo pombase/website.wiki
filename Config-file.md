@@ -54,6 +54,8 @@ Each has:
  - a `display_name` like "Western blot"
  - an `evidence_codes` list
 
+The evidence codes can be any case.  They shouldn't have the word "evidence" at the end.  eg. use "Western blot" not "Western blot evidence".  That's because we have both versions in Chado (needs fixing) so the web code checks for annotations with and without the " evidence" at the end as the evidence code.
+
 ### `summary_relations_to_hide`
 
 ### `summary_gene_relations_to_collect`

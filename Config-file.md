@@ -1,24 +1,49 @@
-# `cv_config`
+# Configuration
 
-## `filters`
+## `extension_display_names`
 
-The `filters` item is a list of the filters that should shown for each annotation type.
+## `extension_relation_order`
 
-Filter types:
+## `evidence_types`
 
-### `term`
+## `cv_config`
+
+There is a configuration item here for each ontology annotation section on the gene pages.
+
+Attributes:
+
+### `feature_type`
+
+This defaults to "gene" and is set to "genotype" for the phenotype annotation sections.
+
+### `display_name`
+
+The title to use at the top of the section.  eg. "Single allele phenotype"
+
+### `filters`
+
+The `filters` item is a list of the configuration for the filters that should shown for this section.
+
+Attributes:
 
 #### `display_name`
 
-The name for this filter shown to the user.
+The name for the filter that is shown to the user.
 
-#### `categories`
+#### `filter_type`
 
-A category divides the annotation by ancestor.  Each category has:
+A unique identifier for this filter.  eg. "evidence"
+
+#### `term_categories`
+
+For `term` type filters this is used to group the annotation by ancestor term.  Each category has:
 
  - a `display_name` like "Normal process"
  - an ancestors list with the ancestor term ID and the relation to follow to get to the ancestor
 
 There can be multiple ancestors per category.  The category will contain all terms that have any of the configured ancestors.
 
+### `summary_relations_to_hide`
+
+### `summary_gene_relations_to_collect`
 

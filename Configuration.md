@@ -1,6 +1,6 @@
 # The configuration file
 
-Most configuration is in the [[configuration file|Config-file]].
+Most configuration is in the [[main configuration file|Config-file]].
 
 # Adding a new external reference
 

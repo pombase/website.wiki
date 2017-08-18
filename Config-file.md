@@ -60,6 +60,10 @@ and the special case: `NCBI_ALL_IDS` which will create a string containing name,
 
 The URL of the external site.  The `<<IDENTIFIER>>` in the string will be replaced with the value of the field set with the `field_name` setting.
 
+### `go_xrf_abbrev`
+
+Instead of providing a `url` you can provide a database abbreviation that matches an entry in `GO.xrf_abbs`
+
 ## `extension_relation_order`
 
 ## `evidence_types`

@@ -21,6 +21,8 @@ This will match any annotation where the term is a descendent of "GO:0003824" an
 
 The string in the "reciprocal_display" field is used in the "Relationship" column of the target of gene page section.
 
+Sub-fields of `extension_display_names`:
+
 ### `ref_type`
 
 The string to appear in the first column of the external references table
@@ -29,6 +31,30 @@ The string to appear in the first column of the external references table
 
 This reference will only appear on gene page with these types.  Some be an array with the values "mRNA gene" and/or "pseudogene".  It can also be "ALL" so it will appear on all pages including RNA gene pages.
 
+### `name`
+
+The string to appear in column 2.
+
+### `description`
+
+Column 4 contents.
+
+### `field_name`
+
+The field of the gene to substitute into the configured URL.
+
+Possibilities:
+
+- `uniquename`: the systematic ID
+- `name`: the gene name
+- `uniprot_identifier`
+- `orfeome_identifier`
+
+and the special case: `NCBI_ALL_IDS` which will create a string containing name, uniquename and synonyms suitable for a link to PubMed.
+
+### `url`
+
+The URL of the external site.  The `<<IDENTIFIER>>` in the string will be replaced with the value of the field set with the `field_name` setting.
 
 ## `extension_relation_order`
 

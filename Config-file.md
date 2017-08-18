@@ -1,6 +1,48 @@
-# Configuration
+# Adding a new external reference
+
+At the moment there are two files to edit to add a new external reference.
+
+## build_app.sh
+
+https://github.com/pombase/website/blob/master/frontend/etc/build_app.sh
+
+The "abbreviation" from the GO.xrf_abbs needs to be added to this line:
+
+ABBREVS="AGI_LocusCode CDD DDJB EC ECOGENE EMBL  ...
+
+## pombase_v2_config.json
+
+Then the rest of the configuration need to be added to the "external_gene_references" section in this file in SVN:
+pombe-embl/website/pombase_v2_config.json
+
+### `"ref_type"`
+
+The string to appear in the first column of the external references table
+
+### `"feature_types"`
+
+This reference will only appear on gene page with these types.  Some be an array with the values "mRNA gene" and/or "pseudogene".  It can also be "ALL" so it will appear on all pages including RNA gene pages.
+
+# Configuration file
+
 
 ## `extension_display_names`
+
+To appear in the "Target of" part of the gene page the annotation must have a extension relation that matches a "rel_name" in this section.  Some items have a "if_descendent_of" setting.  If that is present then the term in the annotation must be a descendent of the configured term.
+
+eg.
+
+    {
+      "rel_name": "has_direct_input",
+      "if_descendent_of": "GO:0003824",
+      "display_name": "has substrate",
+      "reciprocal_display": "substrate of"
+    },
+
+This will match any annotation where the term is a descendent of "GO:0003824" and has "has_direct_input" as a extension relation.
+
+The string in the "reciprocal_display" field is used in the "Relationship" column of the target of gene page section.
+
 
 ## `extension_relation_order`
 

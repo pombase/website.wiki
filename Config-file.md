@@ -1,72 +1,72 @@
-# File location
+## File location
 
 The config file is in SVN: `pombe-embl/website/pombase_v2_config.json`
 
 The following setting are available:
 
-# `extension_display_names`
+## `extension_display_names`
 
 To appear in the "Target of" part of the gene page the annotation must have a extension relation that matches a "rel_name" in this section.  Some items have a "if_descendent_of" setting.  If that is present then the term in the annotation must be a descendent of the configured term.
 
 eg.
 
-    {
-      "rel_name": "has_direct_input",
-      "if_descendent_of": "GO:0003824",
-      "display_name": "has substrate",
-      "reciprocal_display": "substrate of"
-    },
-
+    {                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
+      "rel_name": "has_direct_input",                                                                                                                                                                                                                                                                                                                                                                                                                                                       
+      "if_descendent_of": "GO:0003824",                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+      "display_name": "has substrate",                                                                                                                                                                                                                                                                                                                                                                                                                                                      
+      "reciprocal_display": "substrate of"                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+    },                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
 This will match any annotation where the term is a descendent of "GO:0003824" and has "has_direct_input" as a extension relation.
 
 The string in the "reciprocal_display" field is used in the "Relationship" column of the target of gene page section.
 
-## `"ref_type"`
+### `ref_type`
 
 The string to appear in the first column of the external references table
 
-## `"feature_types"`
+### `feature_types`
 
 This reference will only appear on gene page with these types.  Some be an array with the values "mRNA gene" and/or "pseudogene".  It can also be "ALL" so it will appear on all pages including RNA gene pages.
 
 
-# `extension_relation_order`
+## `extension_relation_order`
 
-# `evidence_types`
+## `evidence_types`
 
-# `cv_config`
+## `cv_config`
 
 There is a configuration item here for each ontology annotation section on the gene pages.
 
 Attributes:
 
-## `feature_type`
+### `feature_type`
 
 This defaults to "gene" and is set to "genotype" for the phenotype annotation sections.
 
-## `display_name`
+### `display_name`
 
 The title to use at the top of the section.  eg. "Single allele phenotype"
 
-## `filters`
+### `filters`
 
 The `filters` item is a list of the configuration for the filters that should shown for this section.
 
 Attributes:
 
-### `display_name`
+#### `display_name`
 
 The name for the filter that is shown to the user.
 
-### `filter_type`
+#### `filter_type`
 
 A unique identifier for this filter.  eg. "evidence"
 
-### `detailed_view_only`
+#### `detailed_view_only`
 
 Should be "true" for filters the should only be shown in the detail (non-summary) view
 
-### `term_categories`
+#### `term_categories`
 
 For `term` type filters this is used to group the annotation by ancestor term.  Each category has:
 
@@ -75,7 +75,7 @@ For `term` type filters this is used to group the annotation by ancestor term.  
 
 There can be multiple ancestors per category.  The category will contain all terms that have any of the configured ancestors.
 
-### `evidence_categories`
+#### `evidence_categories`
 
 Each has:
 
@@ -84,7 +84,7 @@ Each has:
 
 The evidence codes can be any case.  They shouldn't have the word "evidence" at the end.  eg. use "Western blot" not "Western blot evidence".  That's because we have both versions in Chado (needs fixing) so the web code checks for annotations with and without the " evidence" at the end as the evidence code.
 
-## `summary_relations_to_hide`
+### `summary_relations_to_hide`
 
-## `summary_gene_relations_to_collect`
+### `summary_gene_relations_to_collect`
 

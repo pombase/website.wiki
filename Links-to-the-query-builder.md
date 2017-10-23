@@ -1,5 +1,3 @@
-## Links to the query builder
-
 The queries links are defined in the "predefined_queries" section in the config file (pombe-embl/website/pombase_v2_config.json in SVN).
 
 There is an HTML like syntax for adding these inline links to predefined queries.  It's like this:

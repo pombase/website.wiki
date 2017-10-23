@@ -21,6 +21,10 @@ This will match any annotation where the term is a descendent of "GO:0003824" an
 
 The string in the "reciprocal_display" field is used in the "Relationship" column of the target of gene page section.
 
+## `predefined_queries`
+
+See [[Links-to-the-query-builder]]
+
 ## `external_gene_references`
 
 See the ["Adding a new external reference"](https://github.com/pombase/website/wiki/Configuration#adding-a-new-external-reference).

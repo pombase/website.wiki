@@ -45,6 +45,10 @@ One of "explore", "community" or "spotlight".  Required.
 
 A list of images for the top of this panel.  The image will be chosen at random from this list on each visit to the front page.  Required'
 
+### `content`
+
+Markdown content for this panel.  Required.
+
 ### `link`
 
 A link for the bottom of the panel.  Optional.
@@ -52,6 +56,10 @@ A link for the bottom of the panel.  Optional.
 ### `link_label`
 
 The text to use for the `link`, required when `link` is configured.
+
+### `is_current`
+
+If true, this panel config is a candidate for the front page.  If false the panel is only visible in the archive.  Required.
 
 ## `external_gene_references`
 

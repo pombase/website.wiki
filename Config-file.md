@@ -10,13 +10,13 @@ To appear in the "Target of" part of the gene page the annotation must have a ex
 
 eg.
 
-    {                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
-      "rel_name": "has_direct_input",                                                                                                                                                                                                                                                                                                                                                                                                                                                       
-      "if_descendent_of": "GO:0003824",                                                                                                                                                                                                                                                                                                                                                                                                                                                     
-      "display_name": "has substrate",                                                                                                                                                                                                                                                                                                                                                                                                                                                      
-      "reciprocal_display": "substrate of"                                                                                                                                                                                                                                                                                                                                                                                                                                                  
-    },                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+    {
+     "rel_name": "has_direct_input",
+      "if_descendent_of": "GO:0003824",
+      "display_name": "has substrate",
+      "reciprocal_display": "substrate of"
+    },
+
 This will match any annotation where the term is a descendent of "GO:0003824" and has "has_direct_input" as a extension relation.
 
 The string in the "reciprocal_display" field is used in the "Relationship" column of the target of gene page section.

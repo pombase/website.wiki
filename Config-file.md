@@ -23,7 +23,35 @@ The string in the "reciprocal_display" field is used in the "Relationship" colum
 
 ## `predefined_queries`
 
-See [[Links-to-the-query-builder]]
+See [[Links-to-the-query-builder]].
+
+## `front_page_panels`
+
+A list of settings for the front page panels.  The configuration for each panel is chosen randomly from this list on each visit to the front page.
+
+### `title`
+
+The text to include in the title of the panel.  Required.
+
+### `title_link`
+
+Optional external link URL.
+
+### `panel_type`
+
+One of "explore", "community" or "spotlight".  Required.
+
+### `head_image`
+
+A list of images for the top of this panel.  The image will be chosen at random from this list on each visit to the front page.  Required'
+
+### `link`
+
+A link for the bottom of the panel.  Optional.
+
+### `link_label`
+
+The text to use for the `link`, required when `link` is configured.
 
 ## `external_gene_references`
 

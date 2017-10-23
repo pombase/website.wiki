@@ -23,7 +23,7 @@ The string in the "reciprocal_display" field is used in the "Relationship" colum
 
 ## `predefined_queries`
 
-See also: [[Links-to-the-query-builder]].
+See also: [[Links to the query builder|Links-to-the-query-builder]].
 
 ## `front_page_panels`
 

@@ -1,1 +1,1 @@
-git clone git@github.com:pombase/website.git
+    git clone git@github.com:pombase/website.git

@@ -162,3 +162,8 @@ The evidence codes can be any case.  They shouldn't have the word "evidence" at 
 
 ### `summary_gene_relations_to_collect`
 
+## `extra_database_aliases`
+
+This map contains aliases for databases that aren't available in GO.xrf_abbs.  These aliases are also used for fixing the database names for output in `ProteinFeatures.tsv`.
+
+The keys should be lower case and the code will then check for any case.  eg. for the configuration `"amigo": "GO"` the code will look for "amigo", "AMIGO" or "AmiGO" and map it to "GO".   

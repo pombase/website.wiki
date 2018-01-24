@@ -23,7 +23,24 @@ The string in the "reciprocal_display" field is used in the "Relationship" colum
 
 ## `predefined_queries`
 
+Preconfigured links to the query builder and "Canned queries" in the query builder are configured here.
+
+The format is:
+
+```json
+  "<QUERY_ID>": {
+    "name": "<USER_FRIENDLY_NAME>",
+    "constraints": "<QUERY_CONSTRAINTS>"
+  }
+```
+
+The `<QUERY_ID>` can be any string as long it's unique.  The `<USER_FRIENDLY_NAME>` is a short title or description of the query that can be shown to users.  For canned queries (see `canned_query_ids` below) this friendly name is shown in the "Canned queries" section of the query builder.
+
+The `<QUERY_CONSTRAINTS>` is the internal JSON representation of the query.
+
 See also: [[Links to the query builder|Links-to-the-query-builder]].
+
+## `canned_query_ids`
 
 ## `front_page_panels`
 

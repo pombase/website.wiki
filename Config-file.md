@@ -34,7 +34,9 @@ The format is:
   }
 ```
 
-The `<QUERY_ID>` can be any string as long it's unique.  The `<USER_FRIENDLY_NAME>` is a short title or description of the query that can be shown to users.  For canned queries (see `canned_query_ids` below) this friendly name is shown in the "Canned queries" section of the query builder.
+The `<QUERY_ID>` can be any string as long it's unique.
+
+The `<USER_FRIENDLY_NAME>` is a short title or description of the query that can be shown to users.  For canned queries (see `canned_query_ids` below) this friendly name is shown in the "Canned queries" section of the query builder.
 
 The `<QUERY_CONSTRAINTS>` is the internal JSON representation of the query.  This text is available via a hidden menu to the right of each query.
 

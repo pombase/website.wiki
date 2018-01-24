@@ -14,7 +14,7 @@ If the goToResults attribute is set to "false" the link will go to the query bui
 
 The linkText attribute is optional.  If it's not specified the result count will be used as the link text.  That's what we do on the priority unstudied genes page.
 
-The predefinedQueryName attribute is required and must match an entry in the "predefined_queries" section of the config file.
+The predefinedQueryName attribute is required and must match the ID of an entry in the "predefined_queries" section of the config file.
 
 Unfortunately value of the linkText and predefinedQueryName attribute need to be doubly-quoted, there have to be two nested sets of matching quotes, one double-quote and one single quote, like:
 

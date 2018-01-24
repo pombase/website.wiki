@@ -28,13 +28,13 @@ Preconfigured links to the query builder and "Canned queries" in the query build
 The format is:
 
 ```json
-  "<QUERY_ID>": {
+  "<QUERY_NAME>": {
     "name": "<USER_FRIENDLY_NAME>",
     "constraints": "<QUERY_CONSTRAINTS>"
   }
 ```
 
-The `<QUERY_ID>` can be any string as long it's unique.
+The `<QUERY_NAME>` can be any string as long it's unique.
 
 The `<USER_FRIENDLY_NAME>` is a short title or description of the query that can be shown to users.  For canned queries (see `canned_query_ids` below) this friendly name is shown in the "Canned queries" section of the query builder.  For other predefined queries the name is currently not used.
 
@@ -53,14 +53,17 @@ example:
   }
 ```
 
-Whitespace outside of the quotes isn't significant so this could be:
+Whitespace outside of the quotes isn't significant the the newlines are optional.
 
-```json
- "physical_interactors_of_wee1": {
-   "constraints":{"interactors":{"gene_uniquename": "SPCC18B5.03", "interaction_type": "physical"}}}
+This can used in a query in the documentation like this.  The `<QUERY_NAME>` from `predefined_queries` is the `predefinedQueryName` in the query-link.  eg.
+
+```html
+<app-query-link [goToResults]="true" [linkText]="'Physical interactors of wee1'"
+    [predefinedQueryName]="'physical_interactors_of_wee1'">
+</app-query-link> 
 ```
 
-See also: [[Links to the query builder|Links-to-the-query-builder]].
+See [[Links to the query builder|Links-to-the-query-builder]] for more on query links.
 
 ## `canned_query_ids`
 

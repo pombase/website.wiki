@@ -53,9 +53,9 @@ example:
   }
 ```
 
-Whitespace outside of the quotes isn't significant the the newlines are optional.
+Whitespace outside of the quotes isn't significant and the newlines are optional.
 
-This can used in a query in the documentation like this.  The `<QUERY_NAME>` from `predefined_queries` is the `predefinedQueryName` in the query-link.  eg.
+This can be used in a query in the documentation like this.  The `<QUERY_NAME>` from `predefined_queries` is the `predefinedQueryName` in the query-link, e.g.
 
 ```html
 <app-query-link [goToResults]="true" [linkText]="'Physical interactors of wee1'"

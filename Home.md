@@ -1,3 +1,4 @@
 - [[Documentation with Markdown|Documentation-with-Markdown]]
 - [[Website configuration|Configuration]]
+- [[JBrowse configuration|JBrowseConfiguration]]
 - [[Getting a copy of the website code|Get-a-copy-of-the-website-code]].

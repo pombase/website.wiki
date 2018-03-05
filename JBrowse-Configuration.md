@@ -2,6 +2,8 @@
 
 The main configuration file is in SVN: `pombe-embl/website/pombase_jbrowse_track_metadata.csv`
 
+This file is included in every nightly load.
+
 Columns:
 
 ### `data_type`

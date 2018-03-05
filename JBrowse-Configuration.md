@@ -54,4 +54,6 @@ The data files for "rnaseq" should be BAM format.
 
 ### `source_url`
 
-The URL of the data file.  The URLs don't necessarily have to www.pombase.org
+The URL of the data file.  The URLs don't necessarily have to www.pombase.org.
+
+Currently the files need to be uploaded to the server at Babraham.

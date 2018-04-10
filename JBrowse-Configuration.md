@@ -18,25 +18,59 @@ If "yes" this track will be displayed in JBrowse.  Use "no" for tracks that aren
 
 The track label displayed to the user and also the key used by JBrowse to identify tracks internally.
 
+### `assayed_gene_product`
+
+Only required for chromatin binding data to specify the protein binding to chromatin
+
+### `technical_mutant_background`
+
+Any background alleles present in cells for technical purposes
+
+### `alleles`
+
+Specify mutant alleles of interest to the experiment. WT designation ignores background mutations.
+eg. pcr1delta or WT 
+
+### `mating_type`
+
+Specify the mating type and ploidy. For vegetative cells haploid is assumed unless diploid is specified.
+eg. h90 or h+ or h- or diploid
+
+### `conditions`
+
+YES, high temperature or glucose MM
+
+### `growth_phase_or_response`
+
+eg. vegetative growth or meiosis or quiescence or glucose starvation or oxidative stress or heat shock
+
+### `strand`
+
+forward or reverse
+
 ### `assay_type`
 
 eg. "DamID / tiling array", "NGS" or "mRNA end sequencing"
 
 ### `first_author`
 
-### `publication_date`
+### `publication_year`
 
 ### `pmed_id`
 
 PubMed ID if known.
 
-### `array_express_id`
+### `study_id`
 
-### `geo_id`
+eg. GSE41773 or E-MTAB-1154
 
-### `ena_study_id`
+### `DB`
 
-### `extra_db_id`
+eg. GEO or Arrayexpress
+
+### `sample_id`
+
+eg. GSM1024004 or ERS078453
 
 ### `ensembl_source_name`
 

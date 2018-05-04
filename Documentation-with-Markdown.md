@@ -113,7 +113,9 @@ The syntax is:
 
 Where `some_predefined_query_id` is the ID of a [predefined query in the config file](https://github.com/pombase/website/wiki/Config-file#predefined_queries)
 
-The `Some description` can be text except single and double quotes.  The surrounding single and double quotes are required.  To have a double quote appear on the web page use the HTML escape sequence `&quot;`.
+The `Some description` can be text except single and double quotes.  The surrounding single and double quotes are required.  To have a double quote appear on the web page use the HTML escape sequence `&quot;`.  eg.
+
+    [linkText]="'Quote just &quot;one&quot; word'"
 
 # Issues
 

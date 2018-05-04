@@ -103,6 +103,18 @@ There are two examples in the menu.md for the community section:
 
 You can link to any page, including gene pages.  eg. `[cdc2 page](gene/SPCC1739.11c)`
 
+## Link to advanced query results
+
+The syntax is:
+
+    <app-query-link [goToResults]="true" [linkText]="'Some description'"
+          [predefinedQueryId]="'some_predefined_query_id'">
+    </app-query-link>
+
+Where `some_predefined_query_id` is the ID of a [predefined query in the config file](https://github.com/pombase/website/wiki/Config-file#predefined_queries)
+
+The `Some description` can be text except single and double quotes.  The surrounding single and double quotes are required.  To have a double quote appear on the web page use the HTML escape sequence `&quot;`.
+
 # Issues
 
 See: [#239](/pombase/website/issues/239) and [#254](/pombase/website/issues/254)

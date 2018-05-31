@@ -99,7 +99,7 @@ A link for the bottom of the panel.  Optional.
 
 The text to use for the `link`, required when `link` is configured.
 
-### `is_current`
+### `show_on_front_page`
 
 If true, this panel config is a candidate for the front page.  If false the panel is only visible in the archive.  Required.
 

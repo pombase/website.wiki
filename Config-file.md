@@ -105,7 +105,7 @@ If true, this panel config is a candidate for the front page.  If false the pane
 
 ## `external_gene_references`
 
-See the ["Adding a new external reference"](https://github.com/pombase/website/wiki/Configuration#adding-a-new-external-reference).
+See also ["Adding a new external reference"](https://github.com/pombase/website/wiki/Configuration#adding-a-new-external-reference).
 
 Sub-fields of `external_gene_references`:
 

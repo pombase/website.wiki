@@ -44,7 +44,16 @@ Each column has these settings:
   - `name` - the internal name for this column which is not displayed
   - `display_name` - the name shown in the website
   - `column_type` - can be:
-       - `attribute` - for values that are strings
-       - `ortholog`
-       - `ontology_term` - for data with a term ID and a name
+       - "attribute" - for values that are strings
+       - "ortholog"
+       - "ontology_term" - for data with a term ID and a name
   - `attr_values` - see below
+
+### The `attr_values` config
+
+The `attr_values` field is a list which specifies the order and colour of values in the tool.
+   - `name` - the value from the database, eg. "viable", "depends_on_conditions" or "DNA metabolic process
+   - `display_name` - the text to show to the user for this value, eg. if the server returns "depends_on_conditions" we display "viable".  This is an optional field.  If not set, the `name` is shown instead.
+   - `color` - the colour to use for this block in the tool
+   - `termid` - when the `column_type` is "ontology_term", this is a ontology ID corresponding to the `name`
+

@@ -21,7 +21,7 @@ There are a few sample pages linked to from the "Docs" section of the main page:
 
 ## Releasing changes
 
-If you make changes, I'll need to re-release the site (for now, I hope to make that more automatic that at some point).  Let me know if you make changes.  It generally takes less than a minute to re-release.
+If you make changes, Kim will need to re-release the site (for now, we hope to make that more automatic that at some point).  Let Kim know if you make changes.  It generally takes 5-10 minutes to-release.
 
 The pages can be edited online via GitHub or locally.  GitHub renders the Markdown files as HTML so you can view them live(-ish).  Unfortunately it does a bad job on tables that don't have headers.  eg.
   https://github.com/pombase/website/blob/master/frontend/src/docs/about/index.md

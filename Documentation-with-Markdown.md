@@ -145,8 +145,7 @@ The `<!-- newsfeed_thumbnail: book_chapter.png -->` directive specifies the thum
 
 FAQ items should be added to this directory: https://github.com/pombase/website/tree/master/frontend/src/docs/faq/
 
-The file names end with ".md"
-eg. "2018-10-24-some-new-news-item.md"
+The file names should end with ".md"
 
 Each file should contain a `#` header as it's first line. eg.
 

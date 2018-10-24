@@ -121,7 +121,7 @@ The `Some description` can be text except single and double quotes.  The surroun
 
 News items should be added to this directory: https://github.com/pombase/website/tree/master/frontend/src/docs/news/
 
-The file name should begin with the dateand end with ".md"
+The file names should begin with the dateand end with ".md"
 eg. "2018-10-24-some-new-news-item.md"
 
 Each file should contain a `###` header as it's first line. eg.
@@ -140,6 +140,27 @@ There are two optional directives that can be added just after the header:
 The `<!-- pombase_flags: frontpage -->` directive will make the item appear on the front page.
 
 The `<!-- newsfeed_thumbnail: book_chapter.png -->` directive specifies the thumbnail to use (if any).  The thumbnail images should be 32x32 pixels and should be added to this directory: https://github.com/pombase/website/tree/master/frontend/src/assets/newsfeed/
+
+## FAQ items
+
+FAQ items should be added to this directory: https://github.com/pombase/website/tree/master/frontend/src/docs/faq/
+
+The file names end with ".md"
+eg. "2018-10-24-some-new-news-item.md"
+
+Each file should contain a `#` header as it's first line. eg.
+
+```
+# Can I download all *S. pombe* phenotype data?
+```
+
+A `pombase_categories` directive should be added just under the header line:
+
+```
+ <!-- pombase_categories: Finding data,Using ontologies -->
+```
+
+If the FAQ file does not contain a `pombase_categories` directive it won't appear in any category.
 
 # Issues
 

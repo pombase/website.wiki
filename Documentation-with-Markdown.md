@@ -121,7 +121,8 @@ The `Some description` can be text except single and double quotes.  The surroun
 
 News items should be added to this directory: https://github.com/pombase/website/tree/master/frontend/src/docs/news/
 
-The file name should begin with the dateand end with ".md", eg. "2018-10-24-some-new-news-items.md".
+The file name should begin with the dateand end with ".md"
+eg. "2018-10-24-some-new-news-item.md"
 
 Each file should contain a `###` header as it's first line. eg.
 

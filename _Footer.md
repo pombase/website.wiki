@@ -1,0 +1,1 @@
+_PomBase is funded by the Wellcome Trust_

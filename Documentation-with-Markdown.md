@@ -117,6 +117,25 @@ The `Some description` can be text except single and double quotes.  The surroun
 
     [linkText]="'Quote just &quot;one&quot; word'"
 
+## News items
+
+News items should be added to this directory: https://github.com/pombase/website/tree/master/frontend/src/docs/news/
+
+The file name should begin with the dateand end with ".md", eg. "2018-10-24-some-new-news-items.md".
+
+Each file should contain a `###` header as it's first line. eg.
+
+```
+### New book chapter about PomBase
+```
+
+There are two options directives that can be added just after the header:
+
+```
+ <!-- pombase_flags: frontpage -->
+ <!-- newsfeed_thumbnail: book_chapter.png -->
+```
+
 # Issues
 
 See: [#239](/pombase/website/issues/239) and [#254](/pombase/website/issues/254)

@@ -1,1 +1,1 @@
-_PomBase is funded by the Wellcome Trust_
+[PomBase](https://www.pombase.org/) is funded by the [Wellcome Trust](https://wellcome.ac.uk/)

@@ -88,7 +88,7 @@ renders as:
 - other item
 
 **BOLD text**
-<img src="http://pombase2.bioinformatics.nz/assets/pombase-logo.png"/>
+<img src="http://www.pombase.org/assets/pombase-logo-small.png"/>
 
 # Some other text
 

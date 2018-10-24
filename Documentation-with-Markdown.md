@@ -130,12 +130,16 @@ Each file should contain a `###` header as it's first line. eg.
 ### New book chapter about PomBase
 ```
 
-There are two options directives that can be added just after the header:
+There are two optional directives that can be added just after the header:
 
 ```
  <!-- pombase_flags: frontpage -->
  <!-- newsfeed_thumbnail: book_chapter.png -->
 ```
+
+The `<!-- pombase_flags: frontpage -->` directive will make the item appear on the front page.
+
+The `<!-- newsfeed_thumbnail: book_chapter.png -->` directive specifies the thumbnail to use (if any).  The thumbnail images should be 32x32 pixels and should be added to this directory: https://github.com/pombase/website/tree/master/frontend/src/assets/newsfeed/
 
 # Issues
 

@@ -1,4 +1,3 @@
-## News feed items
 
 - new items should be added to the directory `website/frontend/src/docs/news/`
 - use Markdown format

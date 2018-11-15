@@ -1,4 +1,5 @@
 - [[Documentation with Markdown|Documentation-with-Markdown]]
+- [[Adding news items|News-feed-items]]
 - [[Website configuration|Configuration]]
 - [[JBrowse configuration|JBrowse-Configuration]]
-- [[Getting a copy of the website code|Get-a-copy-of-the-website-code]].
+- [[Getting a copy of the website code|Get-a-copy-of-the-website-code]]

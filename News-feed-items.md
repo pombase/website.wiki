@@ -1,6 +1,7 @@
 
 - new items should be added to the directory `website/frontend/src/docs/news/`
 - use Markdown format
+- the first line should be a Markdown header eg. `### Some header`
 - file names should start with the date and end with `.md`, eg.
   `2018-05-22-book-chapter.md`
 

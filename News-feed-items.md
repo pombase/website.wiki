@@ -29,3 +29,10 @@ Example:
 
 #### `newsfeed_thumbnail`
 
+To add a thumbnail to the item use:
+
+```
+<!-- newsfeed_thumbnail: browser.png -->
+```
+
+The image file should be added to this directory in Git: `website/frontend/src/assets/newsfeed/`

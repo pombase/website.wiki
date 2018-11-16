@@ -7,14 +7,25 @@
 
 ### Directives
 
-These directives must appear immediately after the heading.  The must be surrounded by html comment characters so the directives aren't displayed in the browser, eg. `<!-- SOME STUFF TO COMMENT OUT -->`
+These directives must appear immediately after the heading.  The must be surrounded by html comment characters so the directives aren't displayed in the browser, eg.
+```
+<!-- SOME STUFF TO COMMENT OUT -->
+```
 
+There are two legal directives:
 
 #### `pombase_flags`
 
 There are two possible flags:
- - `frontpage`
- - `draft`
+ - `frontpage` - this news item should appear on the front page
+ - `draft` - this news item is a draft that shouldn't appear on the web site
+
+Example:
+
+```
+ ### New PomBase genomic region graphics
+ <!-- pombase_flags: frontpage -->
+```
 
 #### `newsfeed_thumbnail`
 

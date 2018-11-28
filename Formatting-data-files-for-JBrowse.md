@@ -16,7 +16,7 @@ do
 done
 ```
 
-Where chromosome.size is:
+Where chromosome.sizes is:
 
 ```
 chr_II_telomeric_gap    20000

@@ -8,5 +8,21 @@ tabix -p bed BranchPoint_v2.sorted.bed.gz
 ### WIG
 
 ```
-for i in `find . -name '*.wig'`; do BW=${i%.wig}.bw; echo $i; wigToBigWig $i ~/pombe/chromosome.sizes $BW; done
+for i in `find . -name '*.wig'`
+do
+  BW=${i%.wig}.bw
+  echo $i
+  wigToBigWig $i ~/pombe/chromosome.sizes $BW
+done
+```
+
+Where chromosome.size is:
+
+```
+chr_II_telomeric_gap    20000
+mitochondrial   19431
+mating_type_region      20128
+III     2452883
+II      4539804
+I       5579133
 ```

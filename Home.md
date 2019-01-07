@@ -3,4 +3,4 @@
 - [[Website configuration|Configuration]]
 - [[JBrowse configuration|JBrowse-Configuration]]
 - [[Getting a copy of the website code|Get-a-copy-of-the-website-code]]
-- [[Updating the documentation|Updating-the-documentation]]
+- [[Updating the documentation HTML files|Updating-the-documentation]]

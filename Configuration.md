@@ -15,7 +15,7 @@ See the [config file](https://github.com/pombase/website/wiki/Config-file#extern
 ## `update_generated_files.sh`
 
 Location:
-https://github.com/pombase/website/blob/master/frontend/etc/update_generated_files.sh
+https://github.com/pombase/website/blob/master/etc/update_generated_files.sh
 
 The "abbreviation" from the GO.xrf_abbs needs to be added to this line:
 

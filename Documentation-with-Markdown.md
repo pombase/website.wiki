@@ -1,7 +1,7 @@
 ## Structure
 
 There is now a directory to contain Markdown documentation:
-  https://github.com/pombase/website/tree/master/frontend/src/docs
+  https://github.com/pombase/website/tree/master/src/docs
 
 The plan is to have a sub-directory of docs for each of the documentation paths (so "about/", "help/", "community/" etc.)
 [[Updating the documentation HTML files|Updating-the-documentation]]
@@ -11,10 +11,10 @@ Each directory will also contain a "menu.md" file containing the Markdown that s
 ## Markdown
 
 Here's an example Markdown file:
-  https://raw.githubusercontent.com/pombase/website/master/frontend/src/docs/community/fission-yeast-community-curation-project.md
+  https://raw.githubusercontent.com/pombase/website/master/src/docs/community/fission-yeast-community-curation-project.md
 
 GitHub renders Markdown into nice HTML by default:
-  https://github.com/pombase/website/blob/master/frontend/src/docs/community/fission-yeast-community-curation-project.md
+  https://github.com/pombase/website/blob/master/src/docs/community/fission-yeast-community-curation-project.md
 
 There are a few sample pages linked to from the "Docs" section of the main page:
   http://pombase2.bioinformatics.nz/
@@ -24,7 +24,7 @@ There are a few sample pages linked to from the "Docs" section of the main page:
 If you make changes, Kim will need to re-release the site (for now, we hope to make that more automatic that at some point).  Let Kim know if you make changes.  It generally takes 5-10 minutes to-release.
 
 The pages can be edited online via GitHub or locally.  GitHub renders the Markdown files as HTML so you can view them live(-ish).  Unfortunately it does a bad job on tables that don't have headers.  eg.
-  https://github.com/pombase/website/blob/master/frontend/src/docs/about/index.md
+  https://github.com/pombase/website/blob/master/src/docs/about/index.md
 
 The documentation HTML files need to be updated and committed to Git when the Markdown files change.  Kim can do this or you can follow [[HTML file update instructions|Updating-the-documentation]] if you have Pandoc installed.
 
@@ -101,7 +101,7 @@ renders as:
 If you need to link to another page in PomBase v2, use path without the `http://pombase2.bioinformatics.nz/` bit.  eg. `[Mailing lists](community/mailing-lists)`
 
 There are two examples in the menu.md for the community section:
-  https://raw.githubusercontent.com/pombase/website/master/frontend/src/docs/community/menu.md
+  https://raw.githubusercontent.com/pombase/website/master/src/docs/community/menu.md
 
 You can link to any page, including gene pages.  eg. `[cdc2 page](gene/SPCC1739.11c)`
 
@@ -121,7 +121,7 @@ The `Some description` can be text except single and double quotes.  The surroun
 
 ## News items
 
-News items should be added to this directory: https://github.com/pombase/website/tree/master/frontend/src/docs/news/
+News items should be added to this directory: https://github.com/pombase/website/tree/master/src/docs/news/
 
 The file names should begin with the dateand end with ".md"
 eg. "2018-10-24-some-new-news-item.md"
@@ -141,11 +141,11 @@ There are two optional directives that can be added just after the header:
 
 The `<!-- pombase_flags: frontpage -->` directive will make the item appear on the front page.
 
-The `<!-- newsfeed_thumbnail: book_chapter.png -->` directive specifies the thumbnail to use (if any).  The thumbnail images should be 32x32 pixels and should be added to this directory: https://github.com/pombase/website/tree/master/frontend/src/assets/newsfeed/
+The `<!-- newsfeed_thumbnail: book_chapter.png -->` directive specifies the thumbnail to use (if any).  The thumbnail images should be 32x32 pixels and should be added to this directory: https://github.com/pombase/website/tree/master/src/assets/newsfeed/
 
 ## FAQ items
 
-FAQ items should be added to this directory: https://github.com/pombase/website/tree/master/frontend/src/docs/faq/
+FAQ items should be added to this directory: https://github.com/pombase/website/tree/master/src/docs/faq/
 
 The file names should end with ".md"
 

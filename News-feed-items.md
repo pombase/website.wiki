@@ -35,4 +35,4 @@ To add a thumbnail to the item use:
 <!-- newsfeed_thumbnail: browser.png -->
 ```
 
-The image file should be added to this directory in Git: `website/src/assets/newsfeed/`
+The image file should be added to this directory in Git: `src/assets/newsfeed/`

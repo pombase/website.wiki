@@ -1,5 +1,5 @@
 
-- new items should be added to the directory `website/src/docs/news/`
+- new items should be added to the directory `src/docs/news/`
 - use Markdown format
 - the first line should be a Markdown header eg. `### Some header`
 - file names should start with the date and end with `.md`, eg.

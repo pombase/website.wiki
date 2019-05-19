@@ -23,10 +23,13 @@ There are a few sample pages linked to from the "Docs" section of the main page:
 
 If you make changes, Kim will need to re-release the site (for now, we hope to make that more automatic that at some point).  Let Kim know if you make changes.  It generally takes 5-10 minutes to-release.
 
+
 The pages can be edited online via GitHub or locally.  GitHub renders the Markdown files as HTML so you can view them live(-ish).  Unfortunately it does a bad job on tables that don't have headers.  eg.
   https://github.com/pombase/website/blob/master/src/docs/about/index.md
 
-The documentation HTML files need to be updated and committed to Git when the Markdown files change.  Kim can do this or you can follow [[HTML file update instructions|Updating-the-documentation]] if you have Pandoc installed.
+~~The documentation HTML files need to be updated and committed to Git when the Markdown files change.  Kim can do this or you can follow [[HTML file update instructions|Updating-the-documentation]] if you have Pandoc installed.~~
+
+NOTE 2019-05-19: this now happens automatically during the release process but it is still useful for checking the HTML output
 
 ## Tables
 

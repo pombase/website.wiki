@@ -8,3 +8,5 @@ Notes:
  - save as .mp4
 
 put the file in /media on the server so that it gets the right MIME type
+
+For cropping, see: https://superuser.com/questions/510985/how-can-i-crop-a-video-to-a-part-of-the-view

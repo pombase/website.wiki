@@ -1,0 +1,23 @@
+The configuration for Spotlights and Explore PomBase items is in the [website config file](https://github.com/pombase/pombase-config/blob/master/website/pombase_v2_config.json).
+
+To add a new item find the last occurrence of: `"panel_type": "spotlight"` then copy and edit it to make a new entry.  This parser for this file is quite fussy so things like commas and double quotes must be just right.
+
+Here's an example:
+```
+    {
+      "title": "Hirano et al., 2018",
+      "title_link": null,
+      "panel_type": "spotlight",
+      "head_image": ["assets/spotlight/2019-10-06-29292846-Lem2-nuclear-envelope.png"],
+      "content": "Lem2 is retained at the nuclear envelope through its interaction with Bqt4 in fission yeast.  LEM domain directly binds to DNA.\nOriginally published in <a href='https://onlinelibrary.wiley.com/doi/full/10.1111/gtc.12557'>Genes Cells</a>.",
+      "reference_id": "PMID:29292846",
+      "link_label": "Publication record in PomBase ...",
+      "date_added": "2019-10-06",
+      "show_on_front_page": true
+    },
+```
+
+These fields need to be edited when adding new items: `title`, `head_image`, `content`, `reference_id` and `date_added`.
+
+The header image needs to be added to the `src/assets/spotight` directory in the website Git repository.  That can be done on the command line or can be added using the "Upload files" button here:
+https://github.com/pombase/website/tree/master/src/assets/spotlight

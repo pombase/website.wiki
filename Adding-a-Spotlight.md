@@ -19,5 +19,7 @@ Here's an example:
 
 These fields need to be edited when adding new items: `title`, `head_image`, `content`, `reference_id` and `date_added`.
 
-The header image needs to be added to the `src/assets/spotight` directory in the website Git repository.  That can be done on the command line or can be added using the "Upload files" button here:
+The file for the `head_image` needs to be added to the `src/assets/spotight` directory in the website Git repository.  That can be done on the command line or can be added using the "Upload files" button here:
 https://github.com/pombase/website/tree/master/src/assets/spotlight
+
+The image should be 300x185 pixels, preferably in PNG format.

@@ -22,4 +22,6 @@ These fields need to be edited when adding new items: `title`, `head_image`, `co
 The file for the `head_image` needs to be added to the `src/assets/spotight` directory in the website Git repository.  That can be done on the command line or can be added using the "Upload files" button here:
 https://github.com/pombase/website/tree/master/src/assets/spotlight
 
+We have also started adding large versions of the Spotlight images here in Git: https://github.com/pombase/website/tree/master/src/assets/graphical_abstract/
+
 The image should be 300x185 pixels, preferably in PNG format.

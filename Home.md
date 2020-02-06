@@ -1,6 +1,6 @@
 - [[Documentation with Markdown|Documentation-with-Markdown]]
 - [[Adding news items|News-feed-items]]
-- [[Adding a Spotlight|spotlight-config]]
+- [[Adding a Spotlight|Adding-a-Spotlight]]
 - [[Website configuration|Configuration]]
 - [[JBrowse configuration|JBrowse-Configuration]]
 - [[Getting a copy of the website code|Get-a-copy-of-the-website-code]]

@@ -1,5 +1,5 @@
 
-- new items should be added to the directory `src/docs/news/`
+- new items should be added to the directory [`src/docs/news/`](https://github.com/pombase/website/tree/master/src/docs/news)
 - use Markdown format
 - the first line should be a Markdown header eg. `### Some header`
 - file names should start with the date and end with `.md`, eg.

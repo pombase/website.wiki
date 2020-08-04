@@ -1,6 +1,6 @@
 ## Track configuration file
 
-The main configuration file is in SVN: `pombe-embl/website/pombase_jbrowse_track_metadata.csv`
+The main configuration file is in the [pombase-config Git repo](https://github.com/pombase/pombase-config/blob/master/website/pombase_jbrowse_track_metadata.csv)
 
 This file is included in every nightly load.
 
@@ -88,6 +88,4 @@ The data files for "rnaseq" should be BAM format.
 
 ### `source_url`
 
-The URL of the data file.  The URLs don't necessarily have to be hosted on www.pombase.org.  Any URL to a datafile will work.
-
-Currently the files need to be uploaded to the server at Babraham.
+The URL of the data file.  The files need to be uploaded to the server at Babraham.

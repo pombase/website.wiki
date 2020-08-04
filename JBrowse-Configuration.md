@@ -14,15 +14,23 @@ eg. "Chromatin binding" or "Poly(A) sites"
 
 If "yes" this track will be displayed in JBrowse.  Use "no" for tracks that aren't ready.
 
+#### `show_feature_label`
+
+If "yes" the label will be shown beside the feature in the track.
+
 #### `label`
 
 The track label displayed to the user and also the key used by JBrowse to identify tracks internally.
+
+#### `comment`
+
+A free-text comment.  Ignore by JBrowse.
 
 #### `assayed_gene_product`
 
 Only required for chromatin binding data to specify the protein binding to chromatin
 
-#### `technical_mutant_background`
+#### `background`
 
 Any background alleles present in cells for technical purposes
 
@@ -31,6 +39,9 @@ Any background alleles present in cells for technical purposes
 Specify mutant alleles of interest to the experiment. WT designation ignores background mutations.
 eg. pcr1delta or WT 
 
+#### `Mutant(s)`
+
+
 #### `mating_type`
 
 Specify the mating type and ploidy. For vegetative cells haploid is assumed unless diploid is specified.
@@ -38,7 +49,7 @@ eg. h90 or h+ or h- or diploid
 
 #### `conditions`
 
-YES, high temperature or glucose MM
+eg. YES, high temperature or glucose MM
 
 #### `growth_phase_or_response`
 
@@ -46,7 +57,7 @@ eg. vegetative growth or meiosis or quiescence or glucose starvation or oxidativ
 
 #### `strand`
 
-forward or reverse
+"forward" or "reverse".  The default is no strand.
 
 #### `assay_type`
 
@@ -66,7 +77,7 @@ eg. GSE41773 or E-MTAB-1154
 
 #### `DB`
 
-eg. GEO or Arrayexpress
+eg. GEO or ArrayExpress
 
 #### `sample_id`
 
@@ -82,9 +93,9 @@ Also from Ensembl Genomes.  It's included in our file in case it's useful.
 
 #### `data_file_type`
 
-Only two type are supported at the moment: "bigwig" and "rnaseq"
+"bigwig", "rnaseq", "GFF", "bed" or "vcf".
 
-The data files for "rnaseq" should be BAM format.
+The data files for "rnaseq" should be `.bam` format.
 
 #### `source_url`
 

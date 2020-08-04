@@ -88,4 +88,4 @@ The data files for "rnaseq" should be BAM format.
 
 #### `source_url`
 
-The URL of the data file.  The files need to be uploaded to the server at Babraham.
+The URL of the data file on pombase.org.  The files need to be uploaded to the server at Babraham.

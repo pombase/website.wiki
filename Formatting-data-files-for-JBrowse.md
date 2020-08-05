@@ -1,3 +1,15 @@
+### Chromosome IDs
+
+All features in data files need to use these chromosome IDs:
+
+ - I
+ - II
+ - III
+ - chr_II_telomeric_gap
+ - mitochondrial
+ - mating_type_region
+   
+
 ### BED / TabixBED
 ```
 sort -k1,1 -k2,2n -k3,3n BranchPoint_v2.bed > BranchPoint_v2.sorted.bed

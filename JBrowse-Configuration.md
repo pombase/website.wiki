@@ -24,7 +24,7 @@ If "yes" the label will be shown beside the feature in the track. Hidden from us
 
 users see: Track label
 
-The track label displayed to the user and also the key used by JBrowse to identify tracks internally.
+The track label displayed to the user and also the key used by JBrowse to identify tracks internally. Labels can't include commas (use semicolons to separate parts).
 
 #### `comment`
 

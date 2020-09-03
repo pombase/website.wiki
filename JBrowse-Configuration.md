@@ -8,52 +8,61 @@ This file is included in every nightly load.
 
 #### `data_type`
 
-eg. "Chromatin binding" or "Poly(A) sites"
+users see (in documentation, submission template, etc.): Data type
+
+e.g. "Chromatin binding" or "Poly(A) sites"
 
 #### `display_in_jbrowse`
 
-If "yes" this track will be displayed in JBrowse.  Use "no" for tracks that aren't ready.
+If "yes" this track will be displayed in JBrowse.  Use "no" for tracks that aren't ready. Hidden from users.
 
 #### `show_feature_label`
 
-If "yes" the label will be shown beside the feature in the track.
+If "yes" the label will be shown beside the feature in the track. Hidden from users.
 
 #### `label`
+
+users see: Track label
 
 The track label displayed to the user and also the key used by JBrowse to identify tracks internally.
 
 #### `comment`
 
-A free-text comment.  Ignore by JBrowse.
+A free-text comment.  Ignored by JBrowse.
 
 #### `assayed_gene_product`
 
-Only required for chromatin binding data to specify the protein binding to chromatin
+Only required for chromatin binding data to specify the protein binding to chromatin.
 
 #### `background`
 
-Any background alleles present in cells for technical purposes
+users see: Strain background
+
+Any background alleles present in cells for technical purposes; can include mating type, ploidy, markers, etc. For vegetative cells haploid is assumed unless diploid is specified.
+
+e.g. h90 or h+/h+ pat1-114 or h- ura4-D18 leu1-32
 
 #### `alleles`
 
-Specify mutant alleles of interest to the experiment. WT designation ignores background mutations.
-eg. pcr1delta or WT 
+users see: WT or mutant
 
-#### `Mutant(s)`
+Notes whether the strain is wild type (WT) or has one or more mutations of experimental interest. WT designation ignores background mutations.
 
+#### `mutant(s)`
 
-#### `mating_type`
+users see: Mutant alleles
 
-Specify the mating type and ploidy. For vegetative cells haploid is assumed unless diploid is specified.
-eg. h90 or h+ or h- or diploid
+Specify mutant alleles of interest to the experiment.
+
+e.g. prp2-1 or pcr1delta
 
 #### `conditions`
 
-eg. YES, high temperature or glucose MM
+e.g. YES, high temperature or glucose MM
 
 #### `growth_phase_or_response`
 
-eg. vegetative growth or meiosis or quiescence or glucose starvation or oxidative stress or heat shock
+e.g. vegetative growth or meiosis or quiescence or glucose starvation or oxidative stress or heat shock
 
 #### `strand`
 
@@ -61,7 +70,7 @@ eg. vegetative growth or meiosis or quiescence or glucose starvation or oxidativ
 
 #### `assay_type`
 
-eg. "DamID / tiling array", "NGS" or "mRNA end sequencing"
+e.g. "DamID / tiling array", "NGS" or "mRNA end sequencing"
 
 #### `first_author`
 
@@ -71,25 +80,17 @@ eg. "DamID / tiling array", "NGS" or "mRNA end sequencing"
 
 PubMed ID if known.
 
-#### `study_id`
-
-eg. GSE41773 or E-MTAB-1154
-
 #### `DB`
 
-eg. GEO or ArrayExpress
+e.g. GEO or ArrayExpress
+
+#### `study_id`
+
+e.g. GSE41773 or E-MTAB-1154
 
 #### `sample_id`
 
-eg. GSM1024004 or ERS078453
-
-#### `ensembl_source_name`
-
-This field is copied from the Ensembl Genomes configuration file.  It's in our configuration file only for reference and can be removed any time.
-
-#### `short_description`
-
-Also from Ensembl Genomes.  It's included in our file in case it's useful.
+e.g. GSM1024004 or ERS078453
 
 #### `data_file_type`
 
@@ -99,4 +100,14 @@ The data files for "rnaseq" should be `.bam` format.
 
 #### `source_url`
 
-The URL of the data file on pombase.org.  The files need to be uploaded to the server at Babraham.
+The URL of the data file on pombase.org.
+
+Files should be placed on oliver1 in a subdirectory of /data/pombase/external_datasets/originals/, and copied over to data/pombase/external_datasets/processed/ and any necessary munging done on the copies in /processed/ (see [[Formatting-data-files-for-JBrowse]]). Name directories following the convention `First-author_YYYY_PMID_nnnnnnn_(optional-short-description)`.
+
+The files then need to be uploaded to the server at Babraham; at present Kim manually pushes a button to do this.
+
+#### Notes
+
+Users submit metadata in a file that collects entries for most of the columns (see https://www.pombase.org/documentation/data-submission-form-for-HTP-sequence-linked-data); we have to add `display_in_jbrowse`, `show_feature_label`, and `source_url`.
+
+Two columns, `ensembl_source_name` and`short_description`, were carried over from the Ensembl Genomes configuration file for a while but have now been deprecated and removed.

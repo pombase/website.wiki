@@ -208,4 +208,8 @@ The evidence codes can be any case.  They shouldn't have the word "evidence" at 
 
 This map contains aliases for databases that aren't available in GO.xrf_abbs.  These aliases are also used for fixing the database names for output in `ProteinFeatures.tsv`.
 
-The keys should be lower case and the code will then check for any case.  eg. for the configuration `"amigo": "GO"` the code will look for "amigo", "AMIGO" or "AmiGO" and map it to "GO".   
+The keys should be lower case and the code will then check for any case.  eg. for the configuration `"amigo": "GO"` the code will look for "amigo", "AMIGO" or "AmiGO" and map it to "GO".
+
+## `term_display_names`
+A map from term name to a tidier name for display purposes.  Currently used for the misc. sequence feature table.
+See: https://github.com/pombase/website/issues/37#issuecomment-765301311

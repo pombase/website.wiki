@@ -213,3 +213,10 @@ The keys should be lower case and the code will then check for any case.  eg. fo
 ## `term_display_names`
 A map from term name to a tidier name for display purposes.  Currently used for the misc. sequence feature table.
 See: https://github.com/pombase/website/issues/37#issuecomment-765301311
+
+## `sequence_feature_page`
+Configuration for the sequence feature page.
+See: https://github.com/pombase/website/issues/37
+
+### `so_types_to_show`
+The SO type names to show on the sequence feature page.

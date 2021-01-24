@@ -1,6 +1,6 @@
 ## File location
 
-The config file is in Git: `https://github.com/pombase/pombase-config/blob/master/website/pombase_v2_config.json`
+The config file is in Git: https://github.com/pombase/pombase-config/blob/master/website/pombase_v2_config.json
 
 The following setting are available:
 

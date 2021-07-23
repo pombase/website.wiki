@@ -19,17 +19,13 @@ GitHub renders Markdown into nice HTML by default:
 There are a few sample pages linked to from the "Docs" section of the main page:
   http://pombase2.bioinformatics.nz/
 
-## Releasing changes
-
-If you make changes, Kim will need to re-release the site (for now, we hope to make that more automatic that at some point).  Let Kim know if you make changes.  It generally takes 5-10 minutes to-release.
-
+## Editing
 
 The pages can be edited online via GitHub or locally.  GitHub renders the Markdown files as HTML so you can view them live(-ish).  Unfortunately it does a bad job on tables that don't have headers.  eg.
   https://github.com/pombase/website/blob/master/src/docs/about/index.md
 
-~~The documentation HTML files need to be updated and committed to Git when the Markdown files change.  Kim can do this or you can follow [[HTML file update instructions|Updating-the-documentation]] if you have Pandoc installed.~~
-
-NOTE 2019-05-19: this now happens automatically during the release process but it is still useful for checking the HTML output
+This editor shows the HTML version of the Markdown text as you type, including tables:
+https://stackedit.io/editor
 
 ## Tables
 
@@ -57,10 +53,7 @@ Here's a tool for creating tables in the right format:
 -  http://www.tablesgenerator.com/markdown_tables
 It can even import CSV files.
 
-## Editing
 
-This editor shows the HTML version of the Markdown text as you type, including tables:
-https://stackedit.io/editor
 
 ## Pandoc
 

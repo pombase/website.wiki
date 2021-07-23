@@ -112,6 +112,66 @@ The `Some description` can be text except single and double quotes.  The surroun
 
     [linkText]="'Quote just &quot;one&quot; word'"
 
+
+## PomBase and JaponicusDB specific sections
+
+The magic (and ugly) directive to start a database specific section is: `%%if db=PomBase`
+
+And to end a section: `%%end db=PomBase`
+
+Example:
+
+```tex
+## some heading
+
+This text will be included in both PomBase and JaponicusDB.
+
+%%if db=PomBase
+This text will only appear in the PomBase documentation.
+%%end db=PomBase
+
+Some text for both DBs.
+
+%%if db=JaponicusDB
+Some documentation for JaponicusDB
+%%if db=JaponicusDB
+
+```
+
+To include part of a line or paragraph, split the line and insert the magic directive with no blank lines around it.  For example for this bit from `advanced-search.md`:
+
+```
+ 3. Select columns to display. A set of gene expression data sets are
+ hidden by default; click "Show gene expression columns" to reveal the
+ additional options.
+```
+ the second sentence can be PomBase only like this:
+
+```tex
+ 3. Select columns to display.
+ %%if db=PomBase
+ A set of gene expression data sets are
+ hidden by default; click "Show gene expression columns" to reveal the
+ additional options.
+ %%end db=PomBase
+```
+
+For PomBase that's equivalent to:
+
+```
+ 3. Select columns to display.
+ A set of gene expression data sets are
+ hidden by default; click "Show gene expression columns" to reveal the
+ additional options.
+```
+
+Otherwise it's:
+```
+ 3. Select columns to display.
+```
+
+
+
 ## News items
 
 News items should be added to this directory: https://github.com/pombase/website/tree/master/src/docs/news/

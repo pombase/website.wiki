@@ -229,7 +229,7 @@ If we didn't want a japonicus status page we would need to remove the links to t
 ...
 ```
 
-Note that the link to the file should not include the `.PomBase` suffix as the processing script sorts that out: `[Sequencing status](status/sequencing-status)`
+Note that the link to a DB specific file should not include the `.PomBase`/`.JaponicusDB` suffix as the processing script sorts that out.  So we use something like: `[Sequencing status](status/sequencing-status)`
 
 
 ## News items

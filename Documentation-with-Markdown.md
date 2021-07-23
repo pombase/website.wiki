@@ -174,7 +174,7 @@ Otherwise it's:
 
 ## Substituting variables
 
-It's possible to use variables to substitute things like DB name and various ways of presenting organism names into the HTML.
+It's possible to use variables to substitute things like database name and various ways of presenting organism names into the HTML.
 
 Here is an example of this in `advanced-search.md`:
 

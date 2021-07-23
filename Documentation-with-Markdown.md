@@ -16,9 +16,6 @@ Here's an example Markdown file:
 GitHub renders Markdown into nice HTML by default:
   https://github.com/pombase/website/blob/master/src/docs/community/fission-yeast-community-curation-project.md
 
-There are a few sample pages linked to from the "Docs" section of the main page:
-  http://pombase2.bioinformatics.nz/
-
 ## Editing
 
 The pages can be edited online via GitHub or locally.  GitHub renders the Markdown files as HTML so you can view them live(-ish).  Unfortunately it does a bad job on tables that don't have headers.  eg.
@@ -74,7 +71,7 @@ eg.
     <bold>
        BOLD text
     </bold>
-    <img src="http://pombase2.bioinformatics.nz/assets/pombase-logo.png"/>
+    <img src="https://www.pombase.org/assets/pombase-logo.png"/>
 
     # Some other text
 
@@ -94,7 +91,7 @@ renders as:
 
 ## Internal PomBase v2 page links
 
-If you need to link to another page in PomBase v2, use path without the `http://pombase2.bioinformatics.nz/` bit.  eg. `[Mailing lists](community/mailing-lists)`
+If you need to link to another page in PomBase v2, use path without the `https://www.pombase.org/` bit.  eg. `[Mailing lists](community/mailing-lists)`
 
 There are two examples in the menu.md for the community section:
   https://raw.githubusercontent.com/pombase/website/master/src/docs/community/menu.md

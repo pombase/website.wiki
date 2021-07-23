@@ -172,6 +172,38 @@ Otherwise it's:
  3. Select columns to display.
 ```
 
+## Substituting variables
+
+It's possible to use variables to substitute things like DB name and various ways of presenting organism names into the HTML.
+
+Here is an example of this in `advanced-search.md`:
+
+```
+The ${database_name} advanced search allows you to construct complex queries
+for *${common_name}* genes. At present all advanced search results are lists
+of genes that match the query specifications. Hints for specific
+searches are available in the [PomBase FAQ](/faq), and linked
+[below](#search-tips).
+```
+for Pombase this is the same as:
+```
+The PomBase advanced search allows you to construct complex queries
+for *S. pombe* genes. At present all advanced search results are lists
+of genes that match the query specifications. Hints for specific
+searches are available in the [PomBase FAQ](/faq), and linked
+[below](#search-tips).
+```
+
+These are the possible variables and their values:
+
+|String in Markdown|PomBase result in HTML|JaponicusDB result|
+|-|-|-|
+|`${database_name}`|PomBase|JaponicusDB|
+|`${genus_and_species}`|Schizosaccharomyces pombe|Schizosaccharomyces japonicus|
+|`${genus}`|Schizosaccharomyces|Schizosaccharomyces|
+|`${species}`|pombe|japonicus|
+|`${common_name}`|S. pombe|S. japonicus|
+
 
 
 ## News items

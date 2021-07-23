@@ -115,9 +115,11 @@ The `Some description` can be text except single and double quotes.  The surroun
 
 ## PomBase and JaponicusDB specific sections
 
-The magic (and ugly) directive to start a database specific section is: `%%if db=PomBase`
+The magic (and ugly) directive to start a database specific section is:
+`%%if db=PomBase`
 
-And to end a section: `%%end db=PomBase`
+And to end a section:
+`%%end db=PomBase`
 
 Example:
 

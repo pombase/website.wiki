@@ -147,13 +147,13 @@ To include part of a line or paragraph, split the line and insert the magic dire
 ```
  the second sentence can be PomBase only like this:
 
-```tex
- 3. Select columns to display.
- %%if db=PomBase
- A set of gene expression data sets are
- hidden by default; click "Show gene expression columns" to reveal the
- additional options.
- %%end db=PomBase
+```
+3. Select columns to display.
+%%if db=PomBase
+A set of gene expression data sets are
+hidden by default; click "Show gene expression columns" to reveal the
+additional options.
+%%end db=PomBase
 ```
 
 For PomBase that's equivalent to:

@@ -205,6 +205,30 @@ These are the possible variables and their values:
 |`${common_name}`|S. pombe|S. japonicus|
 
 
+## Database specific documentation files
+
+It's possible to arrange for specific ".md" files to be included in the documentation for only one database.
+
+For example to include the pombe sequencing-status documentation only in PomBase we can use the filename:
+`src/docs/status/sequencing-status.PomBase.md`
+instead of:
+`src/docs/status/sequencing-status.md`
+
+If it makes sense to have a similar page for japonicus, we'd make a file named:
+`src/docs/status/sequencing-status.JaponicusDB.md`
+
+If we didn't want a japonicus status page we would need to remove the links to that page too.  For example in `src/docs/status/index.md` we would need to wrap the table row the includes the link in the conditional directives: 
+```tex
+...
+| [Genome statistics](status/statistics) | Latest information on the status of the genome |
+%%if db=PomBase
+| [Sequencing status](status/sequencing-status) | Contig size, gap status and progress, including [centromeres](status/centromeres) and [telomeres](status/telomeres) |
+%%end db=PomBase
+| [Sequence updates](status/sequencing-updates) | Changes to the genome sequence since July 2003 |
+| [Sequence updates pending](status/sequence-updates-pending) | Pending changes, mainly from the Broad Institute, some supported by data from other sources |
+...
+```
+
 
 ## News items
 

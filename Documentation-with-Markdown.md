@@ -217,7 +217,7 @@ instead of:
 If it makes sense to have a similar page for japonicus, we'd make a file named:
 `src/docs/status/sequencing-status.JaponicusDB.md`
 
-If we didn't want a japonicus status page we would need to remove the links to that page too.  For example in `src/docs/status/index.md` we would need to wrap the table row the includes the link in the conditional directives: 
+If we didn't want a japonicus status page we would need to remove the links to the sequencing-status page too.  For example in `src/docs/status/index.md` we would need to wrap the table row the includes the link in the conditional directives: 
 ```tex
 ...
 | [Genome statistics](status/statistics) | Latest information on the status of the genome |

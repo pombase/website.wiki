@@ -176,9 +176,11 @@ Otherwise it's:
 
 ## News items
 
-News items should be added to this directory: https://github.com/pombase/website/tree/master/src/docs/news/
+PomBase News items should be added to this directory: https://github.com/pombase/website/tree/master/src/docs/news.PomBase/
 
-The file names should begin with the dateand end with ".md"
+(JaponicusDB news has a [separate directory](https://github.com/pombase/website/tree/master/src/docs/news.JaponicusDB/))
+
+The file names should begin with the date in ISO format and end with ".md"
 eg. "2018-10-24-some-new-news-item.md"
 
 Each file should contain a `###` header as it's first line. eg.
@@ -197,6 +199,7 @@ There are two optional directives that can be added just after the header:
 The `<!-- pombase_flags: frontpage -->` directive will make the item appear on the front page.
 
 The `<!-- newsfeed_thumbnail: book_chapter.png -->` directive specifies the thumbnail to use (if any).  The thumbnail images should be 32x32 pixels and should be added to this directory: https://github.com/pombase/website/tree/master/src/assets/newsfeed/
+
 
 ## FAQ items
 

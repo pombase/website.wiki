@@ -147,7 +147,7 @@ To include part of a line or paragraph, split the line and insert the magic dire
  hidden by default; click "Show gene expression columns" to reveal the
  additional options.
 ```
- the second sentence can be PomBase only like this:
+ the second sentence can be made PomBase only like this:
 
 ```
 3. Select columns to display.

@@ -4,4 +4,4 @@
 - [[Website configuration|Configuration]]
 - [[JBrowse configuration|JBrowse-Configuration]]
 - [[Getting a copy of the website code|Get-a-copy-of-the-website-code]]
-- [[Updating the documentation HTML files|Updating-the-documentation]]
+- [[Generating documentation HTML from Markdown|Generating-documentation-HTML-after-Markdown-is-added-or-edited]]

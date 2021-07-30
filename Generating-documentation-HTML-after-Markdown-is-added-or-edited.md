@@ -1,6 +1,6 @@
 [[Get a copy of the website code|Get-a-copy-of-the-website-code]], then, in the top-level directory run:
 
-```sh
+```
 ./etc/update_generated_files.sh <WEBSITE-CONFIG-PATH>/pombase_v2_config.json
 ```
 

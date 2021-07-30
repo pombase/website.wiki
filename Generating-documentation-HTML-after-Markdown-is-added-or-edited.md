@@ -8,6 +8,10 @@ This command is run automatically during the release process but it is still use
 
 Requirements:
 
-  - [Pandoc](https://pandoc.org/), available as a Ubuntu package: "pandoc"
+  - [Pandoc](https://pandoc.org/)
+    - available as a Ubuntu package: "pandoc"
+    - v2.9.2 definitely works and versions back to v2.2 should be OK too
   - Perl modules: YAML and JSON
      - apt install libyaml-perl libjson-perl
+     - versions shouldn't matter
+

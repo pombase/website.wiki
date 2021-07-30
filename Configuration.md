@@ -2,6 +2,10 @@
 
 Most configuration is in the [[main configuration file|Config-file]].
 
+# Adding a Spotlight
+
+See the [[main Spotlight configuration docs|Adding-a-Spotlight]]
+
 # Adding a new external reference
 
 At the moment there are two potential files to edit to add a new external reference, the [[config file|Config-file]] and `update_generated_files.sh`.

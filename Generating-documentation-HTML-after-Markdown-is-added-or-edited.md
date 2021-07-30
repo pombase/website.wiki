@@ -4,14 +4,18 @@
 ./etc/update_generated_files.sh <WEBSITE-CONFIG-PATH>/pombase_v2_config.json
 ```
 
+The main output is written to `src/app/documentation/docs/docs.component.html`.  When viewed in a browser, it's one big page with no style and internal links don't work.  But it's useful for checking basic formatting like tables and lists.
+
 This command is run automatically during the release process but it is still useful for checking the HTML output when editing the Markdown files.
 
 Requirements:
 
   - [Pandoc](https://pandoc.org/)
     - available as a Ubuntu package: "pandoc"
-    - v2.9.2 definitely works and versions back to v2.2 should be OK too
+    - v2.9.2.1 (latest from Ubuntu) definitely works and versions back to v2.2 should be OK too
   - Perl modules: YAML and JSON
      - apt install libyaml-perl libjson-perl
      - versions shouldn't matter
+  - curl
+
 

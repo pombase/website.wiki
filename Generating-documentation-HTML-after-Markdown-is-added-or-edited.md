@@ -17,5 +17,6 @@ Requirements:
      - apt install libyaml-perl libjson-perl libpandoc-wrapper-perl
      - versions shouldn't matter
   - curl
+  - jq (Ubunutu package: "jq")
 
 

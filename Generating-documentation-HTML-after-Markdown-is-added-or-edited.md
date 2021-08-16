@@ -14,7 +14,7 @@ Requirements:
     - available as a Ubuntu package: "pandoc"
     - v2.9.2.1 (latest from Ubuntu) definitely works and versions back to v2.2 should be OK too
   - Perl modules: YAML and JSON
-     - apt install libyaml-perl libjson-perl libpandoc-wrapper-perl
+     - apt install libyaml-perl libjson-perl
      - versions shouldn't matter
   - curl
   - jq (Ubunutu package: "jq")

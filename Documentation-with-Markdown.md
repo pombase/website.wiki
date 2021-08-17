@@ -199,10 +199,12 @@ These are the possible variables and their values:
 |String in Markdown|PomBase result in HTML|JaponicusDB result|
 |-|-|-|
 |`${database_name}`|PomBase|JaponicusDB|
+|`${lc_database_name}`|pombase|japonicusdb|
 |`${genus_and_species}`|Schizosaccharomyces pombe|Schizosaccharomyces japonicus|
 |`${genus}`|Schizosaccharomyces|Schizosaccharomyces|
 |`${species}`|pombe|japonicus|
 |`${common_name}`|S. pombe|S. japonicus|
+|`${ncbi_taxon_id}`|4896|4897|
 
 
 ## Database specific documentation files

@@ -28,4 +28,6 @@ The internal links in the Markdown file can be checked with:
 ./etc/check_docs_broken_links.pl src/docs src/assets <WEBSITE-CONFIG-PATH>/pombase_v2_config.json
 ```
 
-This check is also performed using a GitHub Action on every "git push".  The Actions page is: https://github.com/pombase/website/actions
+This check is also performed using a GitHub Action on every "git push".
+
+Current status: [![Test status](https://github.com/pombase/website/actions/workflows/test-website.yml/badge.svg)](https://github.com/pombase/website/actions/workflows/test-website.yml)

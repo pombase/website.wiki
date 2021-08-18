@@ -136,7 +136,7 @@ Some text for both DBs.
 
 %%if db=JaponicusDB
 Some documentation for JaponicusDB
-%%if db=JaponicusDB
+%%end db=JaponicusDB
 
 ```
 
@@ -180,7 +180,7 @@ Here is an example of this in `advanced-search.md`:
 
 ```
 The ${database_name} advanced search allows you to construct complex queries
-for *${common_name}* genes. At present all advanced search results are lists
+for ${species_abbrev} genes. At present all advanced search results are lists
 of genes that match the query specifications. Hints for specific
 searches are available in the [PomBase FAQ](/faq), and linked
 [below](#search-tips).
@@ -203,9 +203,10 @@ These are the possible variables and their values:
 |`${genus_and_species}`|Schizosaccharomyces pombe|Schizosaccharomyces japonicus|
 |`${genus}`|Schizosaccharomyces|Schizosaccharomyces|
 |`${species}`|pombe|japonicus|
-|`${common_name}`|S. pombe|S. japonicus|
+|`${species_abbrev}`|S. pombe|S. japonicus|
 |`${ncbi_taxon_id}`|4896|4897|
-
+|`${base_url}`|www.pombase.org|www.japonicusdb.org|
+|`${helpdesk_address}`|(helpdesk at pombase dot org)||
 
 ## Database specific documentation files
 

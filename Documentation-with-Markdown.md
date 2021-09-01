@@ -4,9 +4,11 @@ There is now a directory to contain Markdown documentation:
   https://github.com/pombase/website/tree/master/src/docs
 
 The plan is to have a sub-directory of docs for each of the documentation paths (so "about/", "help/", "community/" etc.)
-[[Updating the documentation HTML files|Updating-the-documentation]]
+
 Each directory will also contain a "menu.md" file containing the Markdown that should appear in the menu at the left.  And an "index.md" which contains the content you should see when you go to eg. http://www.pombase.org/community/
 (ie. you go to a section but don't specify which page)
+
+See also: [[Generating-documentation-HTML-after-Markdown-is-added-or-edited]]
 
 ## Markdown
 

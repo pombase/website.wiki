@@ -205,7 +205,7 @@ These are the possible variables and their values:
 |`${species}`|pombe|japonicus|
 |`${species_abbrev}`|S. pombe|S. japonicus|
 |`${ncbi_taxon_id}`|4896|4897|
-|`${base_url}`|www.pombase.org|www.japonicusdb.org|
+|`${base_url}`|`https//www.pombase.org`|`https://www.japonicusdb.org`|
 |`${helpdesk_address}`|(helpdesk at pombase dot org)||
 
 ## Database specific documentation files

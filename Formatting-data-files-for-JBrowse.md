@@ -8,7 +8,16 @@ All features in data files need to use these chromosome IDs:
  - chr_II_telomeric_gap
  - mitochondrial
  - mating_type_region
-   
+
+### Data directories
+
+On oliver1:
+  - main directory: `/data/pombase/external_datasets/`
+  - original files, one sub-directory per dataset: `/data/pombase/external_datasets/originals`
+  - processed files, with correct chromosome IDs, sorted and indexed: `/data/pombase/external_datasets/processed/`
+
+The `processed` directory is `rsync`ed to:
+  - `/home/ftp/pombase/external_datasets/` on the Babraham server
 
 ### BED / TabixBED
 ```
@@ -38,3 +47,7 @@ III     2452883
 II      4539804
 I       5579133
 ```
+
+### SAM/BAM
+
+JBrowse needed sorted, indexed BAM files.  Both the `.bam` and `.bam.bai` need to be on the server 

@@ -50,4 +50,14 @@ I       5579133
 
 ### SAM/BAM
 
-JBrowse needed sorted, indexed BAM files.  Both the `.bam` and `.bam.bai` need to be on the server 
+JBrowse needed sorted, indexed BAM files with correct chromosome IDs.  Both the `.bam` and `.bam.bai` need to be on the server.
+
+For generating bigWig coverage graphs for use at lower zoom levels:
+```sh
+for i in *.bam
+do base=`basename $i .bam`
+   nice -19 bedtools genomecov -ibam $base.bam -bg -scale 1.0 > $base.bedgraph
+   LC_COLLATE=C sort -k1,1 -k2,2n $base.bedgraph > $base.sorted_bedgraph
+   /usr/local/bin/ucsc-utils/bedGraphToBigWig $base.sorted_bedgraph /tmp/chromosome_sizes.txt $base.bw
+done
+```

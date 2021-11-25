@@ -59,7 +59,7 @@ do
    base=`basename $i .bam`
    nice -19 bedtools genomecov -ibam $base.bam -bg -scale 1.0 > $base.bedgraph
    LC_COLLATE=C sort -k1,1 -k2,2n $base.bedgraph > $base.sorted_bedgraph
-   /usr/local/bin/ucsc-utils/bedGraphToBigWig $base.sorted_bedgraph /tmp/chromosome_sizes.txt $base.bw
+   /usr/local/bin/ucsc-utils/bedGraphToBigWig $base.sorted_bedgraph /var/pomcur/sources/pombe-embl/supporting_files/chromosome_sizes.txt $base.bw
    rm $base.sorted_bedgraph $base.bedgraph
 done
 ```

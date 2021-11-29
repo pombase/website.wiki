@@ -85,7 +85,7 @@ One of "explore", "community" or "spotlight".  Required.
 
 ### `head_image`
 
-A list of images for the top of this panel.  The image will be chosen at random from this list on each visit to the front page.  Required'
+A list of images for the top of this panel.  The image will be chosen at random from this list on each visit to the front page.  Required.
 
 ### `content`
 

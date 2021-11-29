@@ -220,3 +220,14 @@ See: https://github.com/pombase/website/issues/37
 
 ### `so_types_to_show`
 The SO type names to show on the sequence feature page.
+
+## `target_of_config`
+Configuration for the "Target of" section on the gene pages.
+
+### `ontology_labels`
+The text to use in the "Ontology" column of the "Target of" table.
+
+### `relation_priority`
+These relation priorities determine the order of rows in the table.
+Rows with an extension relation with a higher priority will appear closer to the top.
+If a priority isn't configured it defaults to 0.

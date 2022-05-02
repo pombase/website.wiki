@@ -214,8 +214,8 @@ The keys should be lower case and the code will then check for any case.  eg. fo
 A map from term name to a tidier name for display purposes.  Currently used for the misc. sequence feature table.
 See: https://github.com/pombase/website/issues/37#issuecomment-765301311
 
-## `force_external_term_link_prefixes`
-A list of term prefixes for terms that should be external links rather than links to term details pages.  The prefixes need to be added to the "ABBREVS" variable in [update_generated_files.sh](https://github.com/pombase/website/blob/master/etc/update_generated_files.sh).  The IDs in ABBREVS must be in the [GO db-xref file](http://current.geneontology.org/metadata/db-xrefs.yaml) - add a pull request for any missing databases. 
+## `external_term_link_prefixes`
+A list of term prefixes (like "CHEBI") for terms that should be external links rather than links to term details pages.  The prefixes need to be added to the "ABBREVS" variable in [update_generated_files.sh](https://github.com/pombase/website/blob/master/etc/update_generated_files.sh).  The IDs in ABBREVS must be in the [GO db-xref file](http://current.geneontology.org/metadata/db-xrefs.yaml) - add a pull request for any missing databases. 
 
 ## `sequence_feature_page`
 Configuration for the sequence feature page.

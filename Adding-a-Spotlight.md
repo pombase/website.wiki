@@ -24,4 +24,8 @@ https://github.com/pombase/website/tree/master/src/assets/spotlight
 
 We have also started adding large versions of the Spotlight images here in Git: https://github.com/pombase/website/tree/master/src/assets/graphical_abstract/
 
+If the file in `graphical_abstract` has the same name as the file in `assets/spotlight`, the image on the publication page will become clickable to get the large version inline.  Example: https://www.pombase.org/reference/PMID:35320724
+
 The image should be 300x185 pixels, preferably in PNG format.
+
+The large version can be any size and the any format that browsers can cope with.  (PNG or JPEG are probably good choices)

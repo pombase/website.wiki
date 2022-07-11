@@ -67,6 +67,22 @@ This can be used in a query in the documentation like this.  The `<QUERY_NAME>` 
 
 See [[Links to the query builder|Links-to-the-query-builder]] for more on query links.
 
+## `reference_page_extra_links`
+
+Extra links to show on reference page.  The format is:
+
+```
+"PMID:...": [
+   {
+     "link": "SOME_URL",
+     "text": "TEXT_FOR_REF_PAGE"
+   },
+   ...
+],
+...
+
+```
+
 ## `canned_query_ids`
 
 ## `front_page_panels`

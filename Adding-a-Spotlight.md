@@ -2,6 +2,8 @@ The configuration for Spotlights and Explore PomBase items is in the [website co
 
 To add a new item find the last occurrence of: `"panel_type": "spotlight"` then copy and edit it to make a new entry.  This parser for this file is quite fussy so things like commas and double quotes must be just right.
 
+> **NOTE**: Images have to be added to the website repo first, otherwise the github action will fail.
+
 Here's an example:
 ```
     {

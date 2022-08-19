@@ -89,9 +89,9 @@ bigWigToWig GSE110976_EMM_exp_minus.bw GSE110976_EMM_exp_minus.wig
 
 [SAM format](https://en.wikipedia.org/wiki/SAM_(file_format)) is a plain text short read alignment format.  [BAM format](https://en.wikipedia.org/wiki/Binary_Alignment_Map) is the compressed, binary equivalent.
 
-JBrowse needs sorted, indexed BAM files with correct chromosome IDs.  Both the `.bam` and `.bam.bai` are needed.
+JBrowse needs sorted, indexed BAM files with correct chromosome IDs.  Both the `.bam` and `.bam.bai` (index) files are needed.
 
-Most alignment datasets are provided in BAM format, but we need to check and possible check chromosome IDs before use.
+Most alignment datasets are provided in BAM format, but we need to check and possibly check chromosome IDs before use.
 
 [Samtools](https://www.htslib.org/) is the commonest BAM/SAM conversion program.  It does many other things too.
 
@@ -102,7 +102,9 @@ for i in *.bam; do samtools view $i ; done | awk '{print $3}' | sort | uniq
 
 If the files aren't using I, II, etc. the BAM files will need to be converted to SAM format for easier fixing.  SAM files are much bigger than the equivalent BAM files.  SAM format is text, but it's not very human readable.  Luckily for us it's mostly a tab-delimited file and we only need to edit the header lines and column 3 of the main data to fix chromosome ID problems.
 
-Example command to convert BAM to SAM:
+#### Converting BAM to SAM
+
+Example command:
 ```
 samtools view -h -o ERS146824.sam ERS146824.bam
 ```
@@ -123,6 +125,7 @@ ERR135907.7153698       16      I       348     3       51M     *       0       
 ERR135907.22957655      16      I       350     3       51M     *       0       0       GAATCGCTCGAGTTGTGCTGAAATGTCAGTTGAGTCTACCCATTGTTTTTT     IIIGIHIFIIHFIGHIIIFIIIIIIIIIHDHIIGGGIIIIIIFIIGIIIII     MD:Z:51 NH:i:2  HI:i:1  NM:i:0  SM:i:3  XQ:i:40 X2:i:40
 ERR135907.29163716      16      I       352     3       51M     *       0       0       ATCGCTCGAGTTGTGCTGAAATGTCAGTTGAGTCTACCCATTGTTTTTTGA     GGIHHIHIHCIIHIIIIIIHIEIIIIIIIIIIIHIIFIIIIIIIIIIIIII     MD:Z:51 NH:i:2  HI:i:1  NM:i:0  SM:i:3  XQ:i:40 X2:i:40
 ERR135907.32129662      16      I       357     3       48M3S   *       0       0       TCGAGTTGTGCTGAAATGTCAGTTGAGTCTACCCATTGTTTTTTGACGCCT     HIBIIHGIGGIDBIDIDIIIF>GDGGDDEBDGGD@DD9HIHGGGGGGGDGG     MD:Z:48 NH:i:2  HI:i:1  NM:i:0  SM:i:3  XQ:i:40 X2:i:40
+...
 ```
 
 #### SAM to BAM conversion

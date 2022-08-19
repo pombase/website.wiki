@@ -37,6 +37,13 @@ bgzip BranchPoint_v2.sorted.bed
 tabix -p bed BranchPoint_v2.sorted.bed.gz
 ```
 
+The `tabix` command creates a `.tbi` index file for the compressed `.bed` file.  (eg. `BranchPoint_v2.sorted.bed.gz.tbi`)
+Both the `.sorted.bed.gz` and the `.sorted.bed.gz.tbi` file need to be copied to the `processed` directory.
+
+Use the `.sorted.bed.gz.tbi` filename in the URL column of the [[JBrowse metadata table|JBrowse-Configuration]].
+
+See `/data/pombase/external_datasets/processed/Yadav_2012_PMID_23163955_SIDD/` for an example.
+
 ### WIG
 
 ```

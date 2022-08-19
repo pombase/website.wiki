@@ -138,13 +138,23 @@ samtools view -b -o ERS146824.bam ERS146824.sam
 
 Example command to convert SAM to sorted BAM:
 ```
-samtools view -u ERS146824.sam | samtools sort -o out.sorted.bam
+samtools view -u ERS146824.sam | samtools sort -o ERS146824.sorted.bam
 ```
 
 #### Indexing
 
-BAM files need to be indexed for use by JBrowse.
+BAM files need to be indexed for use by JBrowse using `samtools index`.
 
+Example command:
+```
+samtools index ERS146824.sorted.bam
+```
+
+Which generates `ERS146824.sorted.bam.bai`
+
+#### Adding to the metadata file
+
+For the example above we'd need to copy `ERS146824.sorted.bam` and `ERS146824.sorted.bam.bai` to the appropriate sub-directory of the `processed` directory.  The URL in the metadata file should be for `ERS146824.sorted.bam`.  JBrowse will automatically read the index file, `ERS146824.sorted.bam.bai`. 
 
 #### Generating bigWig coverage graphs for use at lower zoom levels
 

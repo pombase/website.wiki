@@ -1,6 +1,6 @@
 ## Track configuration file
 
-The main configuration file is in the [pombase-config Git repo](https://github.com/pombase/pombase-config/blob/master/website/pombase_jbrowse_track_metadata.csv)
+The main configuration file (the "JBrowse metadata file")  is in the [pombase-config Git repo](https://github.com/pombase/pombase-config/blob/master/website/pombase_jbrowse_track_metadata.csv)
 
 This file is included in every nightly load.
 
@@ -102,8 +102,13 @@ The data files for "rnaseq" should be `.bam` format.
 
 The URL of the data file on pombase.org.
 
-Files should be placed on oliver1 in a subdirectory of /data/pombase/external_datasets/originals/, and copied over to data/pombase/external_datasets/processed/ and any necessary munging done on the copies in /processed/ (see [[Formatting-data-files-for-JBrowse]]). Name directories following the convention `First-author_YYYY_PMID_nnnnnnn_(optional-short-description)`.
+Raw files from publications should be placed on oliver1 in a subdirectory of `/data/pombase/external_datasets/originals/`  like `Thodberg_2018_PMID_30566651`.
 
+These original files often need to be fixed to have the correct chromosome IDs.  Once fixed, they'll need to be processed for use by JBrowse (sorted, compressed and indexed, depending on the format).  Once processed they should be copied to a sub-directory of `/data/pombase/external_datasets/processed/`.  For example `Thodberg_2018_PMID_30566651`.
+
+Name directories following the convention: `Author_YYYY_PMID_nnnnnnn_(optional-short-description)`.
+
+See [[Formatting-data-files-for-JBrowse]]) for notes on processing file for JBrowse.
 
 #### Notes
 

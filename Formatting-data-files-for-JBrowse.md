@@ -20,6 +20,10 @@ On oliver1:
   - original files, one sub-directory per dataset: `/data/pombase/external_datasets/originals`
   - processed files, with correct chromosome IDs, sorted and indexed: `/data/pombase/external_datasets/processed/`
 
+In most cases, each dataset/publication has a pair of sub-directories.  One in `originals` and one in `processed`.  For example `/data/pombase/external_datasets/originals/Marguerat_2012_PMID_23101633` and `/data/pombase/external_datasets/processed/Marguerat_2012_PMID_23101633`
+
+We have been moving to standardise the dataset directory names with **AUTHOR**\_**DATE**\_PMID\_**PMID**, like "Marguerat_2012_PMID_23101633".
+
 The `processed` directory is copied to the Babraham server as part of the nightly load:
   - using `rsync`
   - the files are in `/home/ftp/pombase/external_datasets/` on the Babraham server

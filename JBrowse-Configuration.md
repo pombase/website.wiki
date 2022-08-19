@@ -104,7 +104,6 @@ The URL of the data file on pombase.org.
 
 Files should be placed on oliver1 in a subdirectory of /data/pombase/external_datasets/originals/, and copied over to data/pombase/external_datasets/processed/ and any necessary munging done on the copies in /processed/ (see [[Formatting-data-files-for-JBrowse]]). Name directories following the convention `First-author_YYYY_PMID_nnnnnnn_(optional-short-description)`.
 
-The files then need to be uploaded to the server at Babraham; at present Kim manually pushes a button to do this.
 
 #### Notes
 

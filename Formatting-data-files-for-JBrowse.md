@@ -28,9 +28,7 @@ and
 
 We have been moving to standardise the dataset directory names with **AUTHOR**\_**DATE**\_PMID\_**PMID**, like "Marguerat_2012_PMID_23101633".
 
-The `processed` directory is copied to the Babraham server as part of the nightly load:
-  - using `rsync`
-  - the files are in `/home/ftp/pombase/external_datasets/` on the Babraham server
+New sub-directories and files in the `processed` directory are automatically copied to the Babraham server as part of the nightly load using `rsync`.  The files are in `/home/ftp/pombase/external_datasets/` on the Babraham server.
 
 ### BED / TabixBED
 [BED format](https://genome.ucsc.edu/FAQ/FAQformat.html#format1) files need to be sorted and then compressed with `bgzip` for use by JBrowse.  Example:

@@ -31,7 +31,9 @@ We have been moving to standardise the dataset directory names with **AUTHOR**\_
 New sub-directories and files in the `processed` directory are automatically copied to the Babraham server as part of the nightly load using `rsync`.  The files are in `/home/ftp/pombase/external_datasets/` on the Babraham server.
 
 ### BED / TabixBED
-[BED format](https://genome.ucsc.edu/FAQ/FAQformat.html#format1) files need to be sorted and then compressed with `bgzip` for use by JBrowse.  Example:
+[BED format](https://genome.ucsc.edu/FAQ/FAQformat.html#format1) files need to be sorted, then compressed with `bgzip`, and then indexed to be usable by JBrowse.
+
+Example commands:
 
 ```
 sort -k1,1 -k2,2n -k3,3n BranchPoint_v2.bed > BranchPoint_v2.sorted.bed
@@ -42,7 +44,7 @@ tabix -p bed BranchPoint_v2.sorted.bed.gz
 The `tabix` command creates a `.tbi` index file for the compressed `.bed` file.  (eg. `BranchPoint_v2.sorted.bed.gz.tbi`)
 Both the `.sorted.bed.gz` and the `.sorted.bed.gz.tbi` file need to be copied to the `processed` directory.
 
-Use the `.sorted.bed.gz.tbi` filename in the URL column of the [[JBrowse metadata table|JBrowse-Configuration]].
+Use the `.sorted.bed.gz` filename in the URL column of the [[JBrowse metadata table|JBrowse-Configuration]].
 
 See `/data/pombase/external_datasets/processed/Yadav_2012_PMID_23163955_SIDD/` for an example.
 

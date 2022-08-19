@@ -49,17 +49,22 @@ Use the `.sorted.bed.gz` filename in the URL column of the [[JBrowse metadata ta
 See `/data/pombase/external_datasets/processed/Yadav_2012_PMID_23163955_SIDD/` for an example.
 
 ### WIG
+[Wiggle (.wig) format files](https://software.broadinstitute.org/software/igv/WIG) need to converted to [bigWig (.bw) format](https://genome.ucsc.edu/goldenPath/help/bigWig.html) for use by JBrowse. 
 
+We have `wigToBigWig` installed on oliver1 for conversion.
+
+Example commands:
 ```
-for i in `find . -name '*.wig'`
+for i in *.wig
 do
+  # make a file name ending in .bw from one ending in .wig:
   BW=${i%.wig}.bw
   echo $i
-  wigToBigWig $i ~/pombe/chromosome.sizes $BW
+  wigToBigWig $i /var/pomcur/sources/pombe-embl/supporting_files/chromosome_sizes.txt $BW
 done
 ```
 
-Where chromosome.sizes is:
+Where `chromosome.sizes` contains:
 
 ```
 chr_II_telomeric_gap    20000

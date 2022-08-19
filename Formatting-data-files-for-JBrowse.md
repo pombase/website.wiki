@@ -9,6 +9,10 @@ All features in data files need to use these chromosome IDs:
  - mitochondrial
  - mating_type_region
 
+### File processing software
+
+Commands like `samtools` and `bgzip` are installed on oliver1.  If something is missing please let me (kmr) know.
+
 ### Data directories
 
 On oliver1:
@@ -20,7 +24,7 @@ The `processed` directory is `rsync`ed to:
   - `/home/ftp/pombase/external_datasets/` on the Babraham server
 
 ### BED / TabixBED
-[BED format](https://genome.ucsc.edu/FAQ/FAQformat.html#format1) files need to be sorted and then compressed with `bgzip` for use by JBrowse.  Example on `oliver1`:
+[BED format](https://genome.ucsc.edu/FAQ/FAQformat.html#format1) files need to be sorted and then compressed with `bgzip` for use by JBrowse.  Example:
 
 ```
 sort -k1,1 -k2,2n -k3,3n BranchPoint_v2.bed > BranchPoint_v2.sorted.bed

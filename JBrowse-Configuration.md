@@ -116,6 +116,8 @@ So if the data file has this path:
 use this URL:
   - `https://www.pombase.org/external_datasets/Thodberg_2018_PMID_30566651/GSE110976_TSSs.sorted.bed.gz`
 
+(Note that the URL doesn't include `processed`)
+
 See [[Formatting-data-files-for-JBrowse]]) for notes on processing file for JBrowse.
 
 #### Notes

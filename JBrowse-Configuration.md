@@ -118,7 +118,7 @@ use this URL:
 
 (Note that the URL doesn't include `processed`)
 
-See [[Formatting-data-files-for-JBrowse]]) for notes on processing file for JBrowse.
+See [[Formatting-data-files-for-JBrowse]] for notes on processing files for JBrowse.
 
 #### Notes
 

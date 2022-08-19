@@ -87,7 +87,44 @@ bigWigToWig GSE110976_EMM_exp_minus.bw GSE110976_EMM_exp_minus.wig
 
 ### SAM/BAM
 
-JBrowse needs sorted, indexed BAM files with correct chromosome IDs.  Both the `.bam` and `.bam.bai` need to be on the server.
+[SAM format](https://en.wikipedia.org/wiki/SAM_(file_format)) is a plain text short read alignment format.  [BAM format](https://en.wikipedia.org/wiki/Binary_Alignment_Map) is the compressed, binary equivalent.
+
+JBrowse needs sorted, indexed BAM files with correct chromosome IDs.  Both the `.bam` and `.bam.bai` are needed.
+
+Most alignment datasets are provided in BAM format, but we need to check and possible check chromosome IDs before use.
+
+[Samtools](https://www.htslib.org/) is the commonest BAM/SAM conversion program.  It does many other things too.
+
+Quick check to see which chromosome IDs a dataset uses:
+```
+for i in *.bam; do samtools view $i ; done | awk '{print $3}' | sort | uniq
+```
+
+If the files aren't using I, II, etc. the BAM files will need to be converted to SAM format for easier fixing.
+
+Example command to convert BAM to SAM:
+```
+samtools view -h -o ERS146824.sam ERS146824.bam
+```
+
+Example SAM file:
+```
+@SQ     SN:mitochondrial        LN:19431
+@SQ     SN:chr_II_telomeric_gap LN:20000
+@SQ     SN:I    LN:5579133
+@SQ     SN:II   LN:4539804
+@SQ     SN:III  LN:2452883
+@SQ     SN:mating_type_region   LN:20128
+ERR135907.18940180      16      I       6       3       51M     *       0       0       CGTACATCACCTTGTAAGAATTTATCTGCAATAGTTCTTCGGTATTGTACA     D8:;=57>+?:D@:DDDBDDDDBBBB463556;7:'6>777555/56676;     MD:Z:35C15      NH:i:2  HI:i:1  NM:i:1  SM:i:3  XQ:i:40 X2:i:40
+ERR135907.35403634      16      I       18      3       51M     *       0       0       TGTAAGAATTTATCTGCAATAGTCCTTCGGTATTGTACATTGTTCCAAGCA     GDGHGGFHFGHEEEF8F@EGGGEGFCHHHHGHHHHGHHBHHGHHHGHHGGH     MD:Z:51 NH:i:2  HI:i:1  NM:i:0  SM:i:3  XQ:i:40 X2:i:40
+ERR135907.34855373      16      I       118     3       51M     *       0       0       CAGAAGTGTAAGCCATATCACTGTCGGCATGTTCAAACTTTGTCAAACCAC     DAAAGA=?C?A>>DGG?6;>ABE?B?B?CFEEC>GFEE<BGEBDEFGEBE@     MD:Z:51 NH:i:2  HI:i:1  NM:i:0  SM:i:3  XQ:i:40 X2:i:40
+ERR135907.25522986      16      I       217     3       51M     *       0       0       AGTTGTGGTCGGCCTTGCCACATTTATAACAAGTAGATAAGCGTACGGGGC     EHEGHGHHDGHHHHHHHHHHHHDHHHGHHDHGHBHHHHGBHHHHHHHHHHH     MD:Z:51 NH:i:2  HI:i:1  NM:i:0  SM:i:3  XQ:i:40 X2:i:40
+ERR135907.7153698       16      I       348     3       51M     *       0       0       AAGAATCGCTCGAGTTGTGATGAAATGTCAGTTGAGTCTACCCATTGTTTT     GGEGEEGDEGEGGGGGGBG>DHFHHHHHHHHHHHHEHHHHHHDHDHHDHHH     MD:Z:19C31      NH:i:2  HI:i:1  NM:i:1  SM:i:3  XQ:i:40 X2:i:40
+ERR135907.22957655      16      I       350     3       51M     *       0       0       GAATCGCTCGAGTTGTGCTGAAATGTCAGTTGAGTCTACCCATTGTTTTTT     IIIGIHIFIIHFIGHIIIFIIIIIIIIIHDHIIGGGIIIIIIFIIGIIIII     MD:Z:51 NH:i:2  HI:i:1  NM:i:0  SM:i:3  XQ:i:40 X2:i:40
+ERR135907.29163716      16      I       352     3       51M     *       0       0       ATCGCTCGAGTTGTGCTGAAATGTCAGTTGAGTCTACCCATTGTTTTTTGA     GGIHHIHIHCIIHIIIIIIHIEIIIIIIIIIIIHIIFIIIIIIIIIIIIII     MD:Z:51 NH:i:2  HI:i:1  NM:i:0  SM:i:3  XQ:i:40 X2:i:40
+ERR135907.32129662      16      I       357     3       48M3S   *       0       0       TCGAGTTGTGCTGAAATGTCAGTTGAGTCTACCCATTGTTTTTTGACGCCT     HIBIIHGIGGIDBIDIDIIIF>GDGGDDEBDGGD@DD9HIHGGGGGGGDGG     MD:Z:48 NH:i:2  HI:i:1  NM:i:0  SM:i:3  XQ:i:40 X2:i:40
+```
+
 
 For generating bigWig coverage graphs for use at lower zoom levels:
 ```sh

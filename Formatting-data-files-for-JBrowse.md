@@ -49,7 +49,7 @@ Use the `.sorted.bed.gz` filename in the URL column of the [[JBrowse metadata ta
 See `/data/pombase/external_datasets/processed/Yadav_2012_PMID_23163955_SIDD/` for an example.
 
 ### WIG
-[Wiggle (.wig) format files](https://software.broadinstitute.org/software/igv/WIG) need to converted to [bigWig (.bw) format](https://genome.ucsc.edu/goldenPath/help/bigWig.html) for use by JBrowse. 
+[Wiggle (.wig) format files](https://software.broadinstitute.org/software/igv/WIG) need to converted to [bigWig (.bw) format](https://genome.ucsc.edu/goldenPath/help/bigWig.html) for use by JBrowse.  No other processing is needed for bigWig files.  The `.bw` file can be used in the URL column of the [[JBrowse metadata table|JBrowse-Configuration]].
 
 We have `wigToBigWig` installed on oliver1 for conversion.
 
@@ -75,9 +75,19 @@ II      4539804
 I       5579133
 ```
 
+#### Fixing bigWig files
+
+If the dataset is in `.bw` format (which is binary), we may need to convert to `.wig` (text) format so we can fix the chromosome IDs.  We have the `bigWigToWig` command installed for this.
+
+Example command, where `GSE110976_EMM_exp_minus.bw` exists and `GSE110976_EMM_exp_minus.wig` will be created:
+
+```
+bigWigToWig GSE110976_EMM_exp_minus.bw GSE110976_EMM_exp_minus.wig
+```
+
 ### SAM/BAM
 
-JBrowse needed sorted, indexed BAM files with correct chromosome IDs.  Both the `.bam` and `.bam.bai` need to be on the server.
+JBrowse needs sorted, indexed BAM files with correct chromosome IDs.  Both the `.bam` and `.bam.bai` need to be on the server.
 
 For generating bigWig coverage graphs for use at lower zoom levels:
 ```sh

@@ -110,7 +110,11 @@ Name directories following the convention: `Author_YYYY_PMID_nnnnnnn_(optional-s
 
 The URL should begin with `https://www.pombase.org/external_datasets/`, then have the dataset directory name (`Thodberg_2018_PMID_30566651`), then the file name (`GSE110976_TSSs.sorted.bed.gz`).
 
-So if the data file has this path `/data/pombase/external_datasets/processed/Thodberg_2018_PMID_30566651/GSE110976_TSSs.sorted.bed.gz` use this URL: `https://www.pombase.org/external_datasets/Thodberg_2018_PMID_30566651/GSE110976_TSSs.sorted.bed.gz`
+So if the data file has this path:
+  - `/data/pombase/external_datasets/processed/Thodberg_2018_PMID_30566651/GSE110976_TSSs.sorted.bed.gz`
+
+use this URL:
+  - `https://www.pombase.org/external_datasets/Thodberg_2018_PMID_30566651/GSE110976_TSSs.sorted.bed.gz`
 
 See [[Formatting-data-files-for-JBrowse]]) for notes on processing file for JBrowse.
 

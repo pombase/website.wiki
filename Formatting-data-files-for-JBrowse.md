@@ -100,7 +100,7 @@ Quick check to see which chromosome IDs a dataset uses:
 for i in *.bam; do samtools view $i ; done | awk '{print $3}' | sort | uniq
 ```
 
-If the files aren't using I, II, etc. the BAM files will need to be converted to SAM format for easier fixing.
+If the files aren't using I, II, etc. the BAM files will need to be converted to SAM format for easier fixing.  SAM files are much bigger than the equivalent BAM files.  SAM format is text, but it's not very human readable.  Luckily for us it's mostly a tab-delimited file and we only need to edit the header lines and column 3 of the main data to fix chromosome ID problems.
 
 Example command to convert BAM to SAM:
 ```
@@ -125,8 +125,13 @@ ERR135907.29163716      16      I       352     3       51M     *       0       
 ERR135907.32129662      16      I       357     3       48M3S   *       0       0       TCGAGTTGTGCTGAAATGTCAGTTGAGTCTACCCATTGTTTTTTGACGCCT     HIBIIHGIGGIDBIDIDIIIF>GDGGDDEBDGGD@DD9HIHGGGGGGGDGG     MD:Z:48 NH:i:2  HI:i:1  NM:i:0  SM:i:3  XQ:i:40 X2:i:40
 ```
 
+Example command for converting SAM to BAM:
+```
+samtools view -b -o ERS146824.bam ERS146824.sam
+```
 
-For generating bigWig coverage graphs for use at lower zoom levels:
+#### Generating bigWig coverage graphs for use at lower zoom levels
+
 ```sh
 for i in *.bam
 do

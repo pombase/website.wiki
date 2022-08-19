@@ -20,8 +20,9 @@ On oliver1:
   - original files, one sub-directory per dataset: `/data/pombase/external_datasets/originals`
   - processed files, with correct chromosome IDs, sorted and indexed: `/data/pombase/external_datasets/processed/`
 
-The `processed` directory is `rsync`ed to:
-  - `/home/ftp/pombase/external_datasets/` on the Babraham server
+The `processed` directory is copied to the Babraham server as part of the nightly load:
+  - using `rsync`
+  - the files are in `/home/ftp/pombase/external_datasets/` on the Babraham server
 
 ### BED / TabixBED
 [BED format](https://genome.ucsc.edu/FAQ/FAQformat.html#format1) files need to be sorted and then compressed with `bgzip` for use by JBrowse.  Example:

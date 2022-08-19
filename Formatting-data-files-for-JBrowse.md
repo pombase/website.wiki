@@ -125,10 +125,23 @@ ERR135907.29163716      16      I       352     3       51M     *       0       
 ERR135907.32129662      16      I       357     3       48M3S   *       0       0       TCGAGTTGTGCTGAAATGTCAGTTGAGTCTACCCATTGTTTTTTGACGCCT     HIBIIHGIGGIDBIDIDIIIF>GDGGDDEBDGGD@DD9HIHGGGGGGGDGG     MD:Z:48 NH:i:2  HI:i:1  NM:i:0  SM:i:3  XQ:i:40 X2:i:40
 ```
 
-Example command for converting SAM to BAM:
+#### SAM to BAM conversion
+BAM files need to be sorted and index for use by JBrowse.  `samtools` can do both of those tasks.
+
+Example command for converting SAM to BAM, without sorting:
 ```
 samtools view -b -o ERS146824.bam ERS146824.sam
 ```
+
+Example command to convert SAM to sorted BAM:
+```
+samtools view -u ERS146824.sam | samtools sort -o out.sorted.bam
+```
+
+#### Indexing
+
+BAM files need to be indexed for use by JBrowse.
+
 
 #### Generating bigWig coverage graphs for use at lower zoom levels
 

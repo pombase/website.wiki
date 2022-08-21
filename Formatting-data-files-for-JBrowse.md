@@ -154,7 +154,11 @@ Which generates `ERS146824.sorted.bam.bai`
 
 #### Adding to the metadata file
 
-For the example above we'd need to copy `ERS146824.sorted.bam` and `ERS146824.sorted.bam.bai` to the appropriate sub-directory of the `processed` directory.  The URL in the metadata file should be for `ERS146824.sorted.bam`.  JBrowse will automatically read the index file, `ERS146824.sorted.bam.bai`. 
+For the example above we'd need to copy `ERS146824.sorted.bam` and `ERS146824.sorted.bam.bai` to the appropriate sub-directory of the `processed` directory.  The URL in the metadata file should be for `ERS146824.sorted.bam`.  JBrowse will automatically read the index file, `ERS146824.sorted.bam.bai`.
+
+#### `pysam`
+
+Another option for BAM/SAM manipulation is [pysam](https://pysam.readthedocs.io/en/latest/).
 
 #### Generating bigWig coverage graphs for use at lower zoom levels
 

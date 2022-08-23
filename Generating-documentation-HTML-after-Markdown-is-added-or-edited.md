@@ -44,4 +44,14 @@ The internal links in the Markdown file can be checked with:
 
 This check is also performed using a GitHub Action on every "git push".
 
+#### Converting from word documents to html
+
+You may want to write documentation using word, but then include it in the website as markdown. You can convert word documents to markdown using pandoc:
+
+```bash
+# -t commonmark to use regular markdown as the output
+# --wrap to prevent markdown from wrapping lines with `<` characters
+pandoc -t commonmark -f docx --wrap=none doc.docx>test.md
+```
+
 Current status: [![Test status](https://github.com/pombase/website/actions/workflows/test-website.yml/badge.svg)](https://github.com/pombase/website/actions/workflows/test-website.yml)

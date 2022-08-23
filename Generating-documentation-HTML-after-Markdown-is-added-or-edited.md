@@ -1,7 +1,7 @@
 [[Get a copy of the website code|Get-a-copy-of-the-website-code]], then, in the top-level directory run:
 
 ```
-./etc/update_generated_files.sh <WEBSITE-CONFIG-PATH>/pombase_v2_config.json
+./etc/update_generated_files.sh <WEBSITE-CONFIG-PATH>/pombase_v2_config.json <CURATION-REPOSITORY>/data_files/
 ```
 
 The main output is written to `src/app/documentation/docs/docs.component.html`.  When viewed in a browser, it's one big page with no style and internal links don't work.  But it's useful for checking basic formatting like tables and lists.
@@ -18,6 +18,20 @@ Requirements:
      - versions shouldn't matter
   - curl
   - jq (Ubunutu package: "jq")
+
+To install the dependencies in mac:
+
+```bash
+brew install pandoc
+brew install jq
+
+# perl modules
+# update perl package manager
+sudo perl -MCPAN -e 'install Bundle::CPAN' # might take ages
+sudo perl -MCPAN -e 'install Text::CSV'
+sudo perl -MCPAN -e 'install YAML::LibYAML'
+sudo perl -MCPAN -e 'install JSON::XS'
+```
 
 
 #### Checking links

@@ -32,7 +32,7 @@ sudo perl -MCPAN -e 'install Text::CSV'
 sudo perl -MCPAN -e 'install YAML::LibYAML'
 sudo perl -MCPAN -e 'install JSON::XS'
 ```
-
+If that does not work, see: https://formyfriendswithmacs.com/cpan.html
 
 #### Checking links
 

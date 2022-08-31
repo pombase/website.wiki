@@ -44,6 +44,30 @@ The internal links in the Markdown file can be checked with:
 
 This check is also performed using a GitHub Action on every "git push".
 
+#### Checking that the site can be builds
+
+Converting markdown that includes html tags into html can lead to problems (see https://github.com/pombase/website/pull/1924). You can check in advance if the site can be built. This is also checked in github actions on push.
+
+```bash
+# if you haven't, install the node dependencies
+# you may need to switch to the right node version
+npm install
+
+# Get some files
+curl -L https://raw.githubusercontent.com/pombase/pombase-config/master/website/pombase_v2_config.json > main_config.json
+curl -OL http://current.geneontology.org/metadata/GO.xrf_abbs
+curl -OL https://raw.githubusercontent.com/pombase/pombase-config/master/website/trackListTemplate.json
+curl -OL https://raw.githubusercontent.com/pombase/pombase-config/master/website/pombase_jbrowse_track_metadata.csv
+curl -OL https://raw.githubusercontent.com/pombase/pombase-chado/master/etc/create_jbrowse_track_list.pl && chmod a+x create_jbrowse_track_list.pl
+cp src/pombase/index.html src/index.html 
+
+# Run some scripts
+./create_jbrowse_track_list.pl trackListTemplate.json pombase_jbrowse_track_metadata.csv /dev/null /dev/null ./minimal_jbrowse_track_list.json
+
+# Build the site (this will file if there are errors in the html files generated from markdown)
+$node --max_old_space_size=8000 ./node_modules/@angular/cli/bin/ng build
+```
+
 #### Converting from word documents to html
 
 You may want to write documentation using word, but then include it in the website as markdown. You can convert word documents to markdown using pandoc:

@@ -44,7 +44,7 @@ The internal links in the Markdown file can be checked with:
 
 This check is also performed using a GitHub Action on every "git push".
 
-#### Checking that the site can be builds
+#### Checking that the site can be built
 
 Converting markdown that includes html tags into html can lead to problems (see https://github.com/pombase/website/pull/1924). You can check in advance if the site can be built. This is also checked in github actions on push.
 
@@ -64,7 +64,7 @@ cp src/pombase/index.html src/index.html
 # Run some scripts
 ./create_jbrowse_track_list.pl trackListTemplate.json pombase_jbrowse_track_metadata.csv /dev/null /dev/null ./minimal_jbrowse_track_list.json
 
-# Build the site (this will file if there are errors in the html files generated from markdown)
+# Build the site (this will fail if there are errors in the html files generated from markdown)
 $node --max_old_space_size=8000 ./node_modules/@angular/cli/bin/ng build
 ```
 

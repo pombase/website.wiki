@@ -75,12 +75,11 @@ Extra links to show on reference page.  The format is:
 "PMID:...": [
    {
      "link": "SOME_URL",
-     "text": "TEXT_FOR_REF_PAGE"
+     "text": "LINK_LABEL"
    },
    ...
 ],
 ...
-
 ```
 
 ## `canned_query_ids`

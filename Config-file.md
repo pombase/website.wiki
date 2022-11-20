@@ -251,3 +251,9 @@ The text to use in the "Ontology" column of the "Target of" table.
 These relation priorities determine the order of rows in the table.
 Rows with an extension relation with a higher priority will appear closer to the top.
 If a priority isn't configured it defaults to 0.
+
+## `file_exports`
+Configuration for files exported at the end of the nightly load.  These files mostly end up in the ["misc"](https://curation.pombase.org/dumps/latest_build/misc/) directory.
+
+### site_map_term_prefixes
+We create a `sitemap.txt` for Google.  Only pages for terms starting with these term prefixes are written to that file.

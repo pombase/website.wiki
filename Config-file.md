@@ -276,3 +276,19 @@ Config for writing [`rnacentral.json`](https://curation.pombase.org/dumps/latest
 #### `export_so_ids`
 Only details for genes with these SO types (RNA terms) are written to `rnacentral.json`
 
+### `annotation_subsets`
+The exporter has basic support for writing annotation files where the subset and columns to write can be configured.  The output files are TSV format.
+
+#### `term_ids`
+Constrains the term IDs of the annotation.  Only annotation with one of these terms as the parent will be written.
+
+#### `file_name`
+Name of the file written to the `misc` directory.  eg. "increased_sensitivity_to_chemical.tsv"
+
+#### `single_or_multi_locus`
+Write only the annotation from "single" or "multi" allele genotypes.
+
+#### `columns`
+The column names and types to write to the TSV file, retrieved from the annotation data.  `name` can be "gene_uniquename", "gene_name", "allele", "termid" or "term_name".
+
+The `display_name` is the column heading written to the TSV file.

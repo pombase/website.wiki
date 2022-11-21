@@ -255,5 +255,24 @@ If a priority isn't configured it defaults to 0.
 ## `file_exports`
 Configuration for files exported at the end of the nightly load.  These files mostly end up in the ["misc"](https://curation.pombase.org/dumps/latest_build/misc/) directory.
 
-### site_map_term_prefixes
+### `site_map_term_prefixes`
 We create a `sitemap.txt` for Google.  Only pages for terms starting with these term prefixes are written to that file.
+
+### `site_map_reference_prefixes`
+References with these IDs are written to `sitemap.txt`.
+
+### `macromolecular_complexes`
+Config for writing [`Complex_annotation.tsv`](https://curation.pombase.org/dumps/latest_build/misc/Complex_annotation.tsv)
+
+#### `parent_complex_termid`
+Only annotation for terms that are descendants of this are written.
+
+#### `excluded_terms`
+Terms that aren't written, even if they are descendants of `parent_complex_termid`.
+
+### `rnacentral`
+Config for writing [`rnacentral.json`](https://curation.pombase.org/dumps/latest_build/misc/rnacentral.json)
+
+#### `export_so_ids`
+Only details for genes with these SO types (RNA terms) are written to `rnacentral.json`
+

@@ -2,6 +2,8 @@
 
 #### Requirements
 
+  - A check-out of the [website repo](https://github.com/pombase/website)
+    - See: [[Get a copy of the website code|Get-a-copy-of-the-website-code]]
   - [Pandoc](https://pandoc.org/)
     - available as a Ubuntu package: "pandoc"
     - v2.9.2.1 (latest from Ubuntu) definitely works and versions back to v2.2 should be OK too
@@ -26,9 +28,9 @@ sudo perl -MCPAN -e 'install JSON::XS'
 ```
 If that does not work, see: https://formyfriendswithmacs.com/cpan.html
 
-#### Generating
+#### Generating the HTML using `update_generated_files.sh`
 
-[[Get a copy of the website code|Get-a-copy-of-the-website-code]], then, in the top-level directory run:
+In the top-level directory of the `website` checkout, run:
 
 ```
 ./etc/update_generated_files.sh <POMBASE-CONFIG>/website/pombase_v2_config.json <CURATION-REPOSITORY>/data_files/
@@ -54,6 +56,8 @@ This check is also performed using a GitHub Action on every "git push".
 
 Converting markdown that includes html tags into html can lead to problems (see https://github.com/pombase/website/pull/1924). You can check in advance if the site can be built. This is also checked in github actions on push.
 
+This requires [Node.js](https://nodejs.org/en/) to be installed.  On recent versions of Ubuntu, you can do `apt install nodejs`
+
 ```bash
 # if you haven't, install the node dependencies
 # you may need to switch to the right node version
@@ -71,7 +75,7 @@ cp src/pombase/index.html src/index.html
 ./create_jbrowse_track_list.pl trackListTemplate.json pombase_jbrowse_track_metadata.csv /dev/null /dev/null ./minimal_jbrowse_track_list.json
 
 # Build the site (this will fail if there are errors in the html files generated from markdown)
-$node --max_old_space_size=8000 ./node_modules/@angular/cli/bin/ng build
+node --max_old_space_size=8000 ./node_modules/@angular/cli/bin/ng build
 ```
 
 #### Converting from word documents to html

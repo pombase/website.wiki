@@ -11,7 +11,7 @@
      - apt install libyaml-perl libjson-perl
      - versions shouldn't matter
   - curl
-  - jq (Ubunutu package: "jq")
+  - jq (Ubuntu package: "jq")
 
 To install the dependencies in mac:
 

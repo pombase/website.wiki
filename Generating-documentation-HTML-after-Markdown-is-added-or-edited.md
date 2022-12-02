@@ -1,14 +1,6 @@
-[[Get a copy of the website code|Get-a-copy-of-the-website-code]], then, in the top-level directory run:
+### Generating the documentation HTML (FAQ, News, docs) from the command line
 
-```
-./etc/update_generated_files.sh <WEBSITE-CONFIG-PATH>/pombase_v2_config.json <CURATION-REPOSITORY>/data_files/
-```
-
-The main output is written to `src/app/documentation/docs/docs.component.html`.  When viewed in a browser, it's one big page with no style and internal links don't work.  But it's useful for checking basic formatting like tables and lists.
-
-This command is run automatically during the release process but it is still useful for checking the HTML output when editing the Markdown files.
-
-Requirements:
+#### Requirements
 
   - [Pandoc](https://pandoc.org/)
     - available as a Ubuntu package: "pandoc"
@@ -33,6 +25,20 @@ sudo perl -MCPAN -e 'install YAML::LibYAML'
 sudo perl -MCPAN -e 'install JSON::XS'
 ```
 If that does not work, see: https://formyfriendswithmacs.com/cpan.html
+
+#### Generating
+
+[[Get a copy of the website code|Get-a-copy-of-the-website-code]], then, in the top-level directory run:
+
+```
+./etc/update_generated_files.sh <POMBASE-CONFIG>/website/pombase_v2_config.json <CURATION-REPOSITORY>/data_files/
+```
+
+Where `<POMBASE-CONFIG>` is a [pombase-config](https://github.com/pombase/pombase-config) and `<CURATION-REPOSITORY>` is [pombase-curation](https://github.com/pombase/curation).
+
+The main output is written to `src/app/documentation/docs/docs.component.html`.  When viewed in a browser, it's one big page with no style and internal links don't work.  But it's useful for checking basic formatting like tables and lists.
+
+This command is run automatically during the release process but it is still useful for checking the HTML output when editing the Markdown files.
 
 #### Checking links
 

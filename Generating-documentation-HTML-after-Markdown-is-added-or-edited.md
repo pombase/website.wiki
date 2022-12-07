@@ -47,7 +47,7 @@ This command is run automatically during the release process but it is still use
 The internal links in the Markdown file can be checked with:
 
 ```
-./etc/check_docs_broken_links.pl src/docs src/assets <WEBSITE-CONFIG-PATH>/pombase_v2_config.json
+./etc/check_docs_broken_links.pl <WEBSITE-CONFIG-PATH>/pombase_v2_config.json src/docs src/assets 
 ```
 
 This check is also performed using a GitHub Action on every "git push".

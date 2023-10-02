@@ -248,10 +248,15 @@ The path in the website for this overview path of this slim
 Used when a bit more detail is needed.
 
 
-slim_results_description": "A \"slim\" is a high-level subset of terms from an ontology, used to analyze sets of annotated genes. PomBase has created a slim fr\
-om the Mondo Disease Ontology (Mondo) to provide a simple summary of S. pombe genes with human orthologs implicated in disease.",
-            "cv_name": "mondo",
-            "terms":
+### `slim_results_description`
+
+Text to added at the top of the results page when a gene set is slimmed.  Example: https://www.pombase.org/slim:bp_goslim_pombe/from/id/ae2c8f19-6d8c-43bb-a2ac-dc81665b7292
+
+### `cv_name`
+
+The name of the ontology that underlies this slim.
+
+### `terms`
 
 ## `term_display_names`
 A map from term name to a tidier name for display purposes.  Currently used for the misc. sequence feature table.

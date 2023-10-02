@@ -227,6 +227,32 @@ This map contains aliases for databases that aren't available in GO.xrf_abbs.  T
 
 The keys should be lower case and the code will then check for any case.  eg. for the configuration `"amigo": "GO"` the code will look for "amigo", "AMIGO" or "AmiGO" and map it to "GO".
 
+## `slims`
+
+This is a map from slim name to slim config.  The keys are something like `pombe_mondo_slim` and the config details are:
+
+### `slim_display_name`
+
+Something like "Disease slim" to show as a user friendly name for the slim on the website.
+
+### `doc_path`
+
+The path to the documentation for this slim.
+
+### `full_slim_path`
+
+The path in the website for this overview path of this slim
+
+### `description`
+
+Used when a bit more detail is needed.
+
+
+slim_results_description": "A \"slim\" is a high-level subset of terms from an ontology, used to analyze sets of annotated genes. PomBase has created a slim fr\
+om the Mondo Disease Ontology (Mondo) to provide a simple summary of S. pombe genes with human orthologs implicated in disease.",
+            "cv_name": "mondo",
+            "terms":
+
 ## `term_display_names`
 A map from term name to a tidier name for display purposes.  Currently used for the misc. sequence feature table.
 See: https://github.com/pombase/website/issues/37#issuecomment-765301311

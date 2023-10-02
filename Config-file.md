@@ -247,7 +247,6 @@ The path in the website for this overview path of this slim
 
 Used when a bit more detail is needed.
 
-
 ### `slim_results_description`
 
 Text to added at the top of the results page when a gene set is slimmed.  Example: https://www.pombase.org/slim:bp_goslim_pombe/from/id/ae2c8f19-6d8c-43bb-a2ac-dc81665b7292
@@ -257,6 +256,10 @@ Text to added at the top of the results page when a gene set is slimmed.  Exampl
 The name of the ontology that underlies this slim.
 
 ### `terms`
+
+This is a list of the top level terms / slim categories.  Each element is a term name (`name`) and a term ID (`termid`).
+
+#### 
 
 ## `term_display_names`
 A map from term name to a tidier name for display purposes.  Currently used for the misc. sequence feature table.

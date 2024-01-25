@@ -11,7 +11,7 @@ To appear in the "Target of" part of the gene page the annotation must have a ex
 eg.
 
     {
-      "rel_name": "has_direct_input",
+      "rel_name": "has_input",
       "if_descendent_of": "GO:0003824",
       "display_name": "has substrate",
       "reciprocal_display": "substrate of"

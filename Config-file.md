@@ -217,6 +217,11 @@ Each has:
 
 The evidence codes can be any case.  They shouldn't have the word "evidence" at the end.  eg. use "Western blot" not "Western blot evidence".  That's because we have both versions in Chado (needs fixing) so the web code checks for annotations with and without the " evidence" at the end as the evidence code.
 
+### `modification_abbreviations`
+Config for abbreviations in the "modified residue" relation on modification extensions.
+
+See: https://github.com/pombase/pombase-chado/issues/1141#issuecomment-1972530354
+
 ### `summary_relations_to_hide`
 
 ### `summary_gene_relations_to_collect`

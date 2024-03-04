@@ -331,3 +331,19 @@ Write only the annotation from "single" or "multi" allele genotypes.
 The column names and types to write to the TSV file, retrieved from the annotation data.  `name` can be "gene_uniquename", "gene_name", "allele", "termid" or "term_name".
 
 The `display_name` is the column heading written to the TSV file.
+
+## `protein_feature_view`
+
+Configuration for the protein feature viewer (eg. https://www.pombase.org/gene_protein_features/SPBC28F2.12)
+
+### `modification_extension_rel_types`
+
+A list of extension relation types that should be shown when the user moves the mouse over a modification in the protein feature viewer.
+
+### `widget_track_names`
+
+The names of the tracks in the feature viewer.
+
+### `modification_groups`
+
+Each of these groups will get a different colour in the feature viewer.  The colours are currently hard coded here: https://github.com/pombase/pombase-python-web/blob/master/protein_feature_view/templates/protein_feature_view/index.html

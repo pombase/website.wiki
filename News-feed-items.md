@@ -36,3 +36,12 @@ To add a thumbnail to the item use:
 ```
 
 The icon image file should 32x32 pixels and be added to this directory in Git: [`src/assets/newsfeed/`](https://github.com/pombase/website/tree/master/src/assets/newsfeed)
+
+### Front page summaries
+
+To show a summary on the front page with a link to the full post in the news archive, add this magic string on its own line in the Markdown file:
+```
+<!-- end-of-summary -->
+```
+Only the text before this end-of-summary marker will be shown on the front page.
+

@@ -9,7 +9,7 @@
 
 These directives must appear immediately after the heading.  The must be surrounded by html comment characters so the directives aren't displayed in the browser, eg.
 ```
-<!-- SOME STUFF TO COMMENT OUT -->
+<!-- some directive -->
 ```
 
 There are two legal directives:

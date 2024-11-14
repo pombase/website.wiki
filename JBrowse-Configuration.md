@@ -1,6 +1,6 @@
 ## Track configuration file
 
-The main configuration file (the "JBrowse metadata file")  is in the [pombase-config Git repo](https://github.com/pombase/pombase-config/blob/master/website/pombase_jbrowse_track_metadata.csv)
+The main configuration file (the "JBrowse metadata file")  is in the [pombase-config Git repo](https://github.com/pombase/pombase-config/blob/master/website/jbrowse_track_metadata.csv)
 
 This file is included in every nightly load.
 

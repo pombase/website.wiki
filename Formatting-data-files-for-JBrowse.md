@@ -85,6 +85,16 @@ Example command, where `GSE110976_EMM_exp_minus.bw` exists and `GSE110976_EMM_ex
 bigWigToWig GSE110976_EMM_exp_minus.bw GSE110976_EMM_exp_minus.wig
 ```
 
+### GFF
+
+See the [JBrowse FAQ](https://jbrowse.org/docs/faq_setup.html#how-do-i-setup-a-gff-track)
+
+```
+sort -k1,1 -k4,4n myfile.gff > myfile.sorted.gff
+bgzip myfile.sorted.gff
+tabix -p gff myfile.sorted.gff.gz
+```
+
 ### SAM/BAM
 
 [SAM format](https://en.wikipedia.org/wiki/SAM_(file_format)) is a plain text short read alignment format.  [BAM format](https://en.wikipedia.org/wiki/Binary_Alignment_Map) is the compressed, binary equivalent.

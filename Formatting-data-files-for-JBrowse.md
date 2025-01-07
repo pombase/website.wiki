@@ -1,6 +1,6 @@
 ### Chromosome IDs
 
-All features in data files need to use these chromosome IDs:
+All features in data files need to use these chromosome IDs which match the IDs in the GFF3 annotation files used for JBrowse:
 
  - I
  - II

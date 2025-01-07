@@ -101,7 +101,7 @@ tabix -p gff myfile.sorted.gff.gz
 
 JBrowse needs sorted, indexed BAM files with correct chromosome IDs.  Both the `.bam` and `.bam.bai` (index) files are needed.
 
-Most alignment datasets are provided in BAM format, but we need to check and possibly check chromosome IDs before use.
+Most alignment datasets are provided in BAM format, but we need to check and possibly change chromosome IDs before use.
 
 [Samtools](https://www.htslib.org/) is the commonest BAM/SAM conversion program.  It does many other things too.
 

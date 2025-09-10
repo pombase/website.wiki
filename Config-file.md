@@ -81,6 +81,15 @@ Extra links to show on reference page.  The format is:
 ],
 ...
 ```
+Example:
+```
+"PMID:25373780": [
+    {
+        "link": "https://idr.openmicroscopy.org/webclient/?show=screen-3",
+        "text": "Access the microscopy data in Image Data Resource."
+    }
+]
+```
 
 ## `canned_query_ids`
 

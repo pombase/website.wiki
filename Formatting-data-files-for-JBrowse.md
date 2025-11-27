@@ -188,7 +188,7 @@ done
 ```sh
 cd ~/git/pombase-scripts
 uv run -q generate_binding_sites_track.py \
-    /data/tmp/out_dir/fasta/chromosomes/Schizosaccharomyces_pombe_all_chromosomes.fa \
+    <(gzip -d < /var/www/pombase/dumps/latest_build/fasta/chromosomes/Schizosaccharomyces_pombe_all_chromosomes.fa.gz) \
     /data/pombase/internal_datasets/tf_binding_sites
 
 cd /data/pombase/internal_datasets/tf_binding_sites

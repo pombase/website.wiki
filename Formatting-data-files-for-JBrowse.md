@@ -193,4 +193,11 @@ uv run -q generate_binding_sites_track.py \
 
 cd /data/pombase/internal_datasets/tf_binding_sites
 
+for i in *.bed
+do
+  basename=${i%.bed}
+  sort -k1,1 -k2,2n -k3,3n $basename.bed > $basename.sorted.bed
+  bgzip $basename.sorted.bed
+  tabix -p bed $basename.sorted.bed.gz
+done
 ```

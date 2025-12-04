@@ -201,3 +201,10 @@ do
   tabix -p bed $basename.sorted.bed.gz
 done
 ```
+
+Then add track data to: https://github.com/pombase/pombase-config/blob/master/website/jbrowse_track_metadata.csv
+
+See also: https://www.pombase.org/browse-curation/dna-binding-sites
+and: 
+  - [pombase/website#1654
+](https://github.com/pombase/website/issues/1654)

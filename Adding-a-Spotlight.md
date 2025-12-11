@@ -1,8 +1,6 @@
 The configuration for Spotlights is in [spotlights.json](https://github.com/pombase/pombase-config/blob/master/website/spotlights.json).  Explore PomBase items are in the [explore.json](https://github.com/pombase/pombase-config/blob/master/website/explore.json).
 
-To add a new item find the last occurrence of: `"panel_type": "spotlight"` then copy and edit it to make a new entry.  This parser for this file is quite fussy so things like commas and double quotes must be just right.
-
-> **NOTE**: Images have to be added to the website repo first, otherwise the github action will fail.
+> **NOTE**: Images have to be added to the website repo first, otherwise the GitHub action will fail.
 
 Here's an example:
 ```
@@ -24,10 +22,10 @@ These fields need to be edited when adding new items: `title`, `head_image`, `co
 The file for the `head_image` needs to be added to the `src/assets/spotight` directory in the website Git repository.  That can be done on the command line or can be added using the "Upload files" button here:
 https://github.com/pombase/website/tree/master/src/assets/spotlight
 
-We have also started adding large versions of the Spotlight images here in Git: https://github.com/pombase/website/tree/master/src/assets/graphical_abstract/
+Images should be 900 x 555 pixels or 300 x 175 if the larger version isn't possible.  Preferably in PNG format
+
+We have also started adding large high-resolution versions of the Spotlight images here in Git: https://github.com/pombase/website/tree/master/src/assets/graphical_abstract/
 
 If the file in `graphical_abstract` has the same name as the file in `assets/spotlight`, the image on the publication page will become clickable to get the large version inline.  Example: https://www.pombase.org/reference/PMID:35320724
 
-The image should be 300x185 pixels, preferably in PNG format.
-
-The large version can be any size and the any format that browsers can cope with.  (PNG or JPEG are probably good choices)
+The large version can be any size and the any format that browsers can cope with.  Bigger is better.  (PNG or JPEG are probably good choices)

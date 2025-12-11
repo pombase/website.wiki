@@ -17,6 +17,8 @@ Here's an example:
     },
 ```
 
+The entries will be shown in date order so it doesn't matter which order they appear in the config file. It's easiest to add the new entry at the top of the config file, after the `[`.
+
 These fields need to be edited when adding new items: `title`, `head_image`, `content`, `reference_id` and `date_added`.
 
 The file for the `head_image` needs to be added to the `src/assets/spotight` directory in the website Git repository.  That can be done on the command line or can be added using the "Upload files" button here:

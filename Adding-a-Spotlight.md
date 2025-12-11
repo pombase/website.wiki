@@ -1,4 +1,4 @@
-The configuration for Spotlights and Explore PomBase items is in the [website config file](https://github.com/pombase/pombase-config/blob/master/website/pombase_v2_config.json).
+The configuration for Spotlights is in [spotlights.json](https://github.com/pombase/pombase-config/blob/master/website/spotlights.json).  Explore PomBase items are in the [explore.json](https://github.com/pombase/pombase-config/blob/master/website/explore.json).
 
 To add a new item find the last occurrence of: `"panel_type": "spotlight"` then copy and edit it to make a new entry.  This parser for this file is quite fussy so things like commas and double quotes must be just right.
 

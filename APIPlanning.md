@@ -35,6 +35,9 @@ Given an ID return useful basic information:
     - SPD / RIKEN
 
 ### Gene ID mapper
+
+This is probably the most useful API.
+
  - example: submit some UniProt IDs and return pombe IDs (or vice versa)
  - look up orthologs
 

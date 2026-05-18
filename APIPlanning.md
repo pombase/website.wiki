@@ -2,7 +2,7 @@
 
 ### Genes
 
-Given an ID useful basic information:
+Given an ID return useful basic information:
  - symbol
  - product
  - location
@@ -24,4 +24,12 @@ Given an ID useful basic information:
     - UniProtKB
     - BioGRID
     - SPD / RIKEN
- - 
+
+ID mapper:
+ - example: submit some UniProt IDs and return pombe IDs (or vice versa)
+
+GO annotation by gene ID?
+
+Phenotype annotation by gene ID?
+
+Given an ontology term, return the IDs, evidence and references of the genes annotated with the term

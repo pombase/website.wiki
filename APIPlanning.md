@@ -1,11 +1,18 @@
 ## API planning
 
+
+
 ### Genes
 
 Given an ID return useful basic information:
  - symbol
  - product
- - location
+ - transcript ID(s)
+ - protein ID(s)
+ - location (per transcript)
+   - CDS start/stop
+   - gene start/stop
+   - exon cooords
  - characterisation status
  - type
  - product size
@@ -15,21 +22,40 @@ Given an ID return useful basic information:
  - viability status
  - list of (systematic) allele IDs ([issue 986](https://github.com/pombase/pombase-chado/issues/986))
  - taxonomic conservation
+ - orthologs/paralogs with reference
  - transcripts
    - IDs
    - coordination, introns, exons
  - protein sequence
  - mRNA sequence
+ - warnings / comments?
  - external IDs?
     - UniProtKB
     - BioGRID
     - SPD / RIKEN
 
-ID mapper:
+### ID mapper
  - example: submit some UniProt IDs and return pombe IDs (or vice versa)
+ - look up orthologs
 
-GO annotation by gene ID?
+### GO annotation
+ - by gene ID?
+ - by reference
 
-Phenotype annotation by gene ID?
+### Phenotype annotation
+ - by gene ID or reference?
 
-Given an ontology term, return the IDs, evidence and references of the genes annotated with the term
+### Ontology term lookup
+
+Return:
+ - term name
+ - ontology name
+ - aspect
+ - parents?
+ - the IDs, evidence and references of the genes annotated with the term
+
+### References / PMIDs
+
+Return:
+ - the genes for the publication
+ - annotation?

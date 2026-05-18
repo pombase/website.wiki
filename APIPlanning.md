@@ -34,7 +34,7 @@ Given an ID return useful basic information:
     - BioGRID
     - SPD / RIKEN
 
-### ID mapper
+### Gene ID mapper
  - example: submit some UniProt IDs and return pombe IDs (or vice versa)
  - look up orthologs
 
@@ -51,7 +51,7 @@ Return:
  - term name
  - ontology name
  - aspect
- - parents?
+ - descendents / ancestors?
  - the IDs, evidence and references of the genes annotated with the term
 
 ### References / PMIDs

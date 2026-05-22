@@ -34,6 +34,10 @@ Given an ID return useful basic information:
     - BioGRID
     - SPD / RIKEN
 
+#### Lookup by name/synonym?
+
+We need to discuss this.
+
 ### Gene ID mapper
 
 This is probably the most useful API.

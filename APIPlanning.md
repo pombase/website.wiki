@@ -46,10 +46,12 @@ This is probably the most useful API.
  - look up orthologs
 
 ### GO annotation
+ - by GO term ID (include annotations on descendants)
  - by gene ID?
- - by reference
+ - by reference?
 
 ### Phenotype annotation
+ - by term ID (include annotations on descendants)
  - by gene ID or reference?
 
 ### Ontology term lookup
